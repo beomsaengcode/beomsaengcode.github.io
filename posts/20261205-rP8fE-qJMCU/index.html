@@ -1,0 +1,83 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 챗봇 문서 검색, 질문 10개 다 맞혔는데 하이브리드로 섞으면? 도입 전 확인할 3가지 · 범생코드</title><meta name="description" content="검색을 섞었더니, 정답 문서를 1위로 찾던 질문이 10개에서 8개로 줄었어요."><link rel="canonical" href="https://beomsaengcode.github.io/posts/20261205-rP8fE-qJMCU/"><meta property="og:title" content="AI 챗봇 문서 검색, 질문 10개 다 맞혔는데 하이브리드로 섞으면? 도입 전 확인할 3가지 · 범생코드"><meta property="og:description" content="검색을 섞었더니, 정답 문서를 1위로 찾던 질문이 10개에서 8개로 줄었어요."><meta property="og:url" content="https://beomsaengcode.github.io/posts/20261205-rP8fE-qJMCU/"><meta property="og:site_name" content="범생코드"><meta property="og:image" content="https://beomsaengcode.github.io/posts/20261205-rP8fE-qJMCU/thumb.webp"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "AI 챗봇 문서 검색, 질문 10개 다 맞혔는데 하이브리드로 섞으면? 도입 전 확인할 3가지", "description": "검색을 섞었더니, 정답 문서를 1위로 찾던 질문이 10개에서 8개로 줄었어요.", "thumbnailUrl": "https://beomsaengcode.github.io/posts/20261205-rP8fE-qJMCU/thumb.webp", "uploadDate": "2026-12-05T09:58:14.387353+09:00", "embedUrl": "https://www.youtube.com/embed/rP8fE-qJMCU", "inLanguage": "ko"}</script><link rel="icon" href="/profile.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><style>
+:root{--bg:#07090b;--panel:#0d1216;--panel2:#11181d;--line:#1f282f;--fg:#e8edf2;--sub:#a3adb9;--dim:#6b7684;
+--ai:#3dff8b;--pro:#ffb020;--news:#ff6b6b;--base:#e8edf2;--tip:#3dff8b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Pretendard,"Malgun Gothic",sans-serif;
+background-image:radial-gradient(rgba(61,255,139,.05) 1.5px,transparent 1.5px);background-size:28px 28px}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",Consolas,monospace}
+main{min-width:0;overflow-x:hidden;max-width:1040px;margin:0 auto;padding:32px 16px 72px}
+.top{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.top img{width:84px;height:84px;border-radius:20px;border:3px solid var(--ai)}
+.top h1{margin:0;font-size:2rem;font-weight:900;letter-spacing:-.02em}.top h1 span{color:var(--ai)}
+.top p{margin:2px 0 0;color:var(--sub)}
+.links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.links a{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 14px;text-decoration:none;font-weight:700;font-size:.92rem}
+.links a:hover{border-color:var(--ai);color:var(--ai)}
+.term{margin:28px 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+.term .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;background:var(--panel2);border-bottom:1px solid var(--line);color:var(--dim);font-size:.85rem}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#2a333b}.term .bar i:first-child{background:#ff6b6b}.term .bar i:nth-child(2){background:#ffb020}.term .bar i:nth-child(3){background:#3dff8b}
+.term .bar span{margin-left:8px}
+.term ol{list-style:none;margin:0;padding:10px 0}
+.term li a{display:flex;gap:12px;padding:5px 16px;text-decoration:none;font-size:.93rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.term li a:hover{background:var(--panel2)}
+.term .h{color:var(--pro)}.term .t{flex:none}.term .m{overflow:hidden;text-overflow:ellipsis}
+h2{font-size:1.05rem;margin:44px 0 14px;color:var(--sub);font-weight:700}
+h2 b{color:var(--fg)}
+.tabs,.kw{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button,.kw button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--sub);border-radius:999px;padding:6px 14px;font-size:.92rem;font-weight:700}
+.tabs button[aria-pressed=true],.kw button[aria-pressed=true]{color:#06110a;background:var(--ai);border-color:var(--ai)}
+.kw{margin-top:10px}.kw button{font-weight:500;padding:4px 12px;font-size:.86rem}
+.kw button small{color:var(--dim);margin-left:4px}.kw button[aria-pressed=true] small{color:#06110a}
+.search{margin-top:14px;display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:0 14px}
+.search span{color:var(--ai)}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--fg);font:inherit;padding:11px 0;outline:none}
+.grid{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+@media (max-width:640px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card h3{font-size:.92rem}.card .in{padding:10px}.term .bar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--panel);border-radius:16px;overflow:hidden;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--ai);transform:translateY(-2px)}
+.card .th{aspect-ratio:4/5;background:#000 center 6%/cover no-repeat}
+.card .in{padding:12px 14px 16px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:1.02rem;line-height:1.45;font-weight:800}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.82rem;color:var(--dim)}
+.badge{display:inline-block;border-radius:6px;padding:1px 8px;font-size:.78rem;font-weight:800;color:#0b0b0b}
+.badge.ai{background:var(--ai)}.badge.pro{background:var(--pro)}.badge.news{background:var(--news)}
+.badge.base{background:none;color:var(--base);border:1px solid var(--base)}.badge.tip{background:none;color:var(--tip);border:1px solid var(--tip)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tags a,.tags span{font-size:.8rem;color:var(--sub);text-decoration:none}
+.empty{color:var(--dim);padding:24px 0}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{white-space:nowrap;text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--dim);font-weight:600;font-size:.84rem}
+td.w{color:var(--ai);width:3.5em}td a{color:var(--ai)}td .no{color:var(--dim)}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:.88rem;display:flex;gap:16px;flex-wrap:wrap}
+footer a{color:var(--dim)}
+/* 글 */
+.post{max-width:760px}
+.crumb{overflow-wrap:anywhere;color:var(--dim);font-size:.88rem;text-decoration:none}.crumb:hover{color:var(--ai)}
+.post h1{overflow-wrap:anywhere;font-size:1.75rem;line-height:1.35;margin:10px 0 6px;font-weight:900;letter-spacing:-.01em}
+.post .en{color:var(--dim);margin:0 0 18px;font-size:.92rem}
+.video{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;margin:18px 0}
+.video iframe{width:300px;max-width:100%;aspect-ratio:9/16;border:1px solid var(--line);border-radius:16px;background:#000}
+.video .lead{flex:1 1 240px;min-width:0}
+.lead p{margin:0 0 12px}
+.facts{margin:14px 0 0;padding:12px 16px;border-left:3px solid var(--ai);background:var(--panel);border-radius:0 10px 10px 0;list-style:none}
+.facts li{margin:4px 0}
+.src{color:var(--dim);font-size:.86rem;margin-top:10px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.steps li:before{content:counter(s,decimal-leading-zero);font-family:"JetBrains Mono",monospace;color:var(--ai);font-weight:700}
+.memo{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px 18px}
+.memo h3{margin:0 0 8px;font-size:1.02rem}.memo p{margin:6px 0;color:var(--sub)}
+.code{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--ai);border-radius:14px;padding:14px 18px;text-decoration:none}
+.code b{color:var(--ai)}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.rel .card .th{aspect-ratio:16/10}
+@media (max-width:640px){.links{margin-left:0}.top h1{font-size:1.7rem}.post h1{font-size:1.45rem}.video iframe{width:100%;max-width:340px;margin:0 auto;display:block}.video{display:block}}
+</style></head><body><main class="post"><div class="top"><a href="/"><img src="/profile.png" alt="범생코드"></a><div><h1>범생<span>코드</span></h1><p>매일 쓰는 기술 뒤의 구조를 그림으로</p></div><nav class="links"><a href="https://www.youtube.com/@범생코드">유튜브</a><a href="https://www.instagram.com/beomsaeng.code/">인스타그램</a><a href="https://github.com/beomsaengcode/beomsaeng-code">코드</a></nav></div>
+<p style="margin-top:28px"><a class="crumb mono" href="/">~/beomsaengcode/posts/20261205-rP8fE-qJMCU</a></p>
+<div class="meta"><span class="badge ai">롱폼</span><span class="mono">2026.12.05</span><span class="tags"><a href="/#RAG">#RAG</a><a href="/#하이브리드 검색">#하이브리드 검색</a><a href="/#AI 챗봇 도입">#AI 챗봇 도입</a><a href="/#검색 품질">#검색 품질</a></span></div>
+<h1>AI 챗봇 문서 검색, 질문 10개 다 맞혔는데 하이브리드로 섞으면? 도입 전 확인할 3가지</h1><p class="en">AI chatbot document search: 10/10 questions right, then hybrid search? 3 checks before adopting</p>
+<div class="video"><iframe src="https://www.youtube.com/embed/rP8fE-qJMCU" title="AI 챗봇 문서 검색, 질문 10개 다 맞혔는데 하이브리드로 섞으면? 도입 전 확인할 3가지" loading="lazy" allowfullscreen></iframe>
+<div class="lead"><p>검색을 섞었더니, 정답 문서를 1위로 찾던 질문이 10개에서 8개로 줄었어요.</p><p>AI 챗봇을 들일 때 꼭 듣는 &quot;하이브리드 검색을 쓰라&quot;는 말, 그대로 해 봤어요.</p><p>챗봇은 답하기 전에 회사 문서함에서 관련 문서를 먼저 찾아요. 여기서 못 찾으면 답도 틀려요.</p><p>화면의 숫자는 전부 내 PC에서 직접 잰 결과예요. (문서 100개: 규정 14 · 이벤트 40 · 상품 FAQ 26 · 공지 14 · 매장 6, 질문 10개, 임베딩 bge-m3)</p><p>도입할 때 확인할 3가지 (업체에 그대로 물어보세요)</p><p>1. 우리 회사 실제 질문 10개로 벡터만 먼저 재 보기</p><p>2. 맞았는지만 말고, 정답 문서가 몇 위였는지 보기</p><p>3. 섞어서 순위가 오른 질문이 있을 때만 섞기</p><p>0:00 결과 먼저</p><p>0:25 문서 100개</p><p>0:49 찾는 법 세 가지</p><p>1:30 결과</p><p>1:57 왜 밀려났나</p><p>2:31 키워드가 더 잘 찾나</p><p>3:00 도입할 때 확인할 것</p><p>코드: github.com/beomsaengcode/beomsaeng-code (week03-retrieval make_docs.py · measure.py · measure_exact.py)</p><p>다음 편: 검색은 정답을 찾는데 답은 아직 8/10. 틀린 답을 열어 보니 채점 코드가 틀렸어요</p><ul class="facts"><li>정답 문서를 1위로 찾은 질문: 벡터(뜻으로 찾기) 10개 · 키워드(낱말 세기) 8개 · 섞기(하이브리드) 8개</li><li>&quot;쿠폰 두 장 같이 써도 돼요?&quot;: 벡터 1위 · 키워드 22위 · 섞기 6위</li><li>섞기 1위는 짧은 글에 &#x27;쿠폰&#x27;이 4번 나오는 이벤트 공지. 정답 규정은 2배 넘게 길어서 키워드 점수가 깎였어요</li><li>제목으로 물은 30개는 셋 다 30개 다 맞힘. 우리 문서에서는 섞어서 나아진 질문이 0개</li><li>상품 코드 · 오류 번호가 많은 문서라면 키워드가 도울 수 있다고 해요. 우리 문서엔 그런 게 없어서 아직 못 쟀어요</li></ul>
+<p class="src"><a href="https://youtu.be/rP8fE-qJMCU">유튜브에서 보기</a> · <a href="https://www.instagram.com/reel/DgjDBpvvsE2/">인스타 릴스</a></p></div></div>
+<h2><b>장면 순서</b></h2><ol class="steps"><li><span>섞었더니 10개가 8개로</span></li><li><span>섞으라는 말 · 끝에 3가지</span></li><li><span>챗봇은 문서부터 찾는다</span></li><li><span>범인은 쿠폰</span></li><li><span>먼저: 왜?</span></li><li><span>문서 100개</span></li><li><span>정답은 규정에만</span></li><li><span>① 벡터: 뜻으로 찾기</span></li><li><span>② 키워드: 컨트롤 F처럼</span></li><li><span>③ 섞기: 두 순위표 합치기</span></li><li><span>같은 질문 = 같은 결과</span></li><li><span>벡터 10 · 키워드 8 · 섞기 8</span></li><li><span>쿠폰: 1위 · 22위 · 6위</span></li><li><span>신선식품: 1위 · 6위 · 4위</span></li><li><span>섞기 1위 = 이벤트 공지</span></li><li><span>규정엔 쿠폰 6번, 그래도 22위</span></li><li><span>글 길이로 깎인다</span></li><li><span>두 순위표 모두 위쪽이 1위</span></li><li><span>1/68 + 1/62 &gt; 1/61 + 1/82</span></li><li><span>키워드가 더 잘 찾는 질문은?</span></li><li><span>제목으로 30개: 30 · 30 · 30</span></li><li><span>섞어서 나아진 질문 0개</span></li><li><span>키워드가 도울 곳: 코드 · 번호</span></li><li><span>저장: 실제 질문 10개로 먼저</span></li><li><span>둘: 정답이 몇 위였나</span></li><li><span>셋: 오른 질문 있을 때만 섞기</span></li><li><span>다음 편: 답은 아직 8/10</span></li><li><span>틀린 건 채점 코드</span></li><li><span>코드: week03-retrieval</span></li></ol><h2><b>메모</b> · 영상에 다 못 넣은 것</h2><div class="memo"><h3>AI 챗봇 도입할 때 확인할 3가지 (저장용)</h3><p>1. 우리 회사 실제 질문 10개로 벡터만 먼저 재 보기</p><p>2. 맞았는지만 말고, 정답 문서가 몇 위였는지 보기</p><p>3. 섞어서 순위가 오른 질문이 있을 때만 섞기</p><p>재는 코드: github.com/beomsaengcode/beomsaeng-code/tree/main/week03-retrieval</p></div><h2><b>같은 키워드 글</b></h2><div class="rel"><a class="card" href="../../posts/20261128-1vF9HuVdPkk/" data-type="롱폼" data-kw="RAG|LLM 평가|temperature|청킹" data-q="같은 코드인데 8점이 6점: ai 점수 제대로 재기 (2주차 rag) rag llm 평가 temperature 청킹"><div class="th" style="background-image:url(../../posts/20261128-1vF9HuVdPkk/thumb.webp)"></div><div class="in"><div class="meta"><span class="badge ai">롱폼</span><span class="mono">2026.11.28</span></div><h3>같은 코드인데 8점이 6점: AI 점수 제대로 재기 (2주차 RAG)</h3><div class="tags"><span>#RAG</span><span>#LLM 평가</span><span>#temperature</span><span>#청킹</span></div></div></a><a class="card" href="../../posts/20261125-NOLfH4vTd8k/" data-type="롱폼" data-kw="RAG|청킹|임베딩|벡터 검색" data-q="회사 규정 물었더니 ai가 지어냈다, 50줄로 고치기 (2주차 rag) rag 청킹 임베딩 벡터 검색"><div class="th" style="background-image:url(../../posts/20261125-NOLfH4vTd8k/thumb.webp)"></div><div class="in"><div class="meta"><span class="badge ai">롱폼</span><span class="mono">2026.11.25</span></div><h3>회사 규정 물었더니 AI가 지어냈다, 50줄로 고치기 (2주차 RAG)</h3><div class="tags"><span>#RAG</span><span>#청킹</span><span>#임베딩</span><span>#벡터 검색</span></div></div></a></div><footer><span>© 범생코드</span><a href="https://github.com/beomsaengcode/beomsaeng-code">코드 저장소 (MIT)</a><a href="/privacy/">개인정보처리방침</a></footer></main></body></html>
