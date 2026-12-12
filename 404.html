@@ -1,0 +1,109 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><!--bs-measure--><script>(function(){try{var q=new URLSearchParams(location.search).get('kv_off');if(q==='1')localStorage.setItem('kv_off','1');if(q==='0')localStorage.removeItem('kv_off');window.bsOff=localStorage.getItem('kv_off')==='1'}catch(e){}})()</script><script>if(!window.bsOff){(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-4T5LH9291H';document.head.appendChild(s)})();window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-4T5LH9291H',{"send_page_view": false, "site": "it"});window.bsSend=function(e,p,done){p.transport_type='beacon';p.event_callback=done||function(){};p.event_timeout=800;gtag('event',e,p)}}</script><script>window.bsNotFound=1</script><script>(function(){if(window.bsOff)return;
+var AI=['chatgpt.com','chat.openai.com','openai.com','perplexity.ai','gemini.google.com','copilot.microsoft.com','claude.ai',
+'wrtn.ai','clova-x.naver.com','cue.search.naver.com','grok.com','x.ai','chat.deepseek.com','you.com','phind.com','genspark.ai',
+'felo.ai','kagi.com','meta.ai','chat.mistral.ai'],AIN=['chatgpt','perplexity','gemini','copilot','claude'],
+EXTRA={yt_video:'video_click',yt_chapter:'video_click',code_repo:'code_click',code_post:'code_click',code_week:'code_click'};
+function hostOf(u){try{return new URL(u).hostname.toLowerCase().replace(/^www\./,'')}catch(e){return ''}}
+function aiOf(s){for(var i=0;i<AI.length;i++){var a=AI[i];if(s===a||s.slice(-a.length-1)==='.'+a)return a}return AIN.indexOf(s)>=0?s:''}
+function group(s){if(!s)return 'direct';if(aiOf(s))return 'ai';
+if(/(^|\.)(youtube\.com|youtu\.be)$/.test(s)||s==='youtube')return 'youtube';
+if(/(^|\.)(google|yahoo)\.[a-z.]+$/.test(s)||/(^|\.)(naver\.com|daum\.net|bing\.com|zum\.com|duckduckgo\.com)$/.test(s)
+||/^(google|naver|daum|bing|zum|duckduckgo|yahoo)$/.test(s))return 'search';
+return 'other'}
+var own=location.hostname.toLowerCase().replace(/^www\./,''),ref=hostOf(document.referrer),utm='',g=null,ai='',landing=true;
+try{utm=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase().replace(/^www\./,'')}catch(e){}
+if(!utm&&ref&&ref===own){landing=false;try{g=sessionStorage.getItem('bs_src');ai=sessionStorage.getItem('bs_ai')||''}catch(e){}g=g||'direct'}
+else{g=group(utm||ref);ai=g==='ai'?aiOf(utm||ref):'';try{sessionStorage.setItem('bs_src',g);sessionStorage.setItem('bs_ai',ai)}catch(e){}}
+window.bsSource=g;window.bsAi=ai;
+function base(){var p={source_group:g};if(ai)p.ai_source=ai;return p}
+function on(){return typeof window.bsSend==='function'}
+function send(e,p,done){if(on()){try{window.bsSend(e,p,done);return}catch(x){}}if(done)done()}
+var pv=base();if(window.bsNotFound)pv.not_found=1;send('page_view',pv);
+if(landing)send('site_visit',base());
+document.addEventListener('click',function(ev){var t=ev.target,el=t&&t.closest?t.closest('[data-track]'):null;if(!el)return;
+var n=el.getAttribute('data-track'),x=EXTRA[n];
+function p(){var o=base();o.track_name=n;o.link_url=el.href||el.getAttribute('data-t')||el.getAttribute('data-k')||'';return o}
+var leave=on()&&el.href&&!ev.defaultPrevented&&ev.button===0&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)&&(!el.target||el.target==='_self')&&!el.hasAttribute('download');
+if(x)send(x,p());
+if(!leave){send('site_click',p());return}
+ev.preventDefault();var u=el.href,gone=false;function go(){if(!gone){gone=true;location.href=u}}
+setTimeout(go,900);send('site_click',p(),go)},true)})()</script><!--/bs-measure--><meta name="viewport" content="width=device-width,initial-scale=1"><title>없는 쪽 · 범생코드</title><meta name="description" content="없는 쪽"><link rel="canonical" href="https://beomsaengcode.github.io/404.html"><meta property="og:title" content="없는 쪽 · 범생코드"><meta property="og:description" content="없는 쪽"><meta property="og:url" content="https://beomsaengcode.github.io/404.html"><meta property="og:site_name" content="범생코드"><meta name="robots" content="noindex"><link rel="icon" href="/profile.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><style>
+:root{--bg:#07090b;--panel:#0d1216;--panel2:#11181d;--line:#1f282f;--fg:#e8edf2;--sub:#a3adb9;--dim:#6b7684;
+--ai:#3dff8b;--pro:#ffb020;--news:#ff6b6b;--base:#e8edf2;--tip:#3dff8b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Pretendard,"Malgun Gothic",sans-serif;
+background-image:radial-gradient(rgba(61,255,139,.05) 1.5px,transparent 1.5px);background-size:28px 28px}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",Consolas,monospace}
+main{min-width:0;overflow-x:hidden;max-width:1040px;margin:0 auto;padding:32px 16px 72px}
+.top{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.top img{width:84px;height:84px;border-radius:20px;border:3px solid var(--ai)}
+.top h1{margin:0;font-size:2rem;font-weight:900;letter-spacing:-.02em}.top h1 span{color:var(--ai)}
+.top p{margin:2px 0 0;color:var(--sub)}
+.links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.links a{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 14px;text-decoration:none;font-weight:700;font-size:.92rem}
+.links a:hover{border-color:var(--ai);color:var(--ai)}
+.term{margin:28px 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+.term .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;background:var(--panel2);border-bottom:1px solid var(--line);color:var(--dim);font-size:.85rem}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#2a333b}.term .bar i:first-child{background:#ff6b6b}.term .bar i:nth-child(2){background:#ffb020}.term .bar i:nth-child(3){background:#3dff8b}
+.term .bar span{margin-left:8px}
+.term ol{list-style:none;margin:0;padding:10px 0}
+.term li a{display:flex;gap:12px;padding:5px 16px;text-decoration:none;font-size:.93rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.term li a:hover{background:var(--panel2)}
+.term .h{color:var(--pro)}.term .t{flex:none}.term .m{overflow:hidden;text-overflow:ellipsis}
+h2{font-size:1.05rem;margin:44px 0 14px;color:var(--sub);font-weight:700}
+h2 b{color:var(--fg)}
+.tabs,.kw{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button,.kw button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--sub);border-radius:999px;padding:6px 14px;font-size:.92rem;font-weight:700}
+.tabs button[aria-pressed=true],.kw button[aria-pressed=true]{color:#06110a;background:var(--ai);border-color:var(--ai)}
+.kw{margin-top:10px}.kw button{font-weight:500;padding:4px 12px;font-size:.86rem}
+.kw button small{color:var(--dim);margin-left:4px}.kw button[aria-pressed=true] small{color:#06110a}
+.search{margin-top:14px;display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:0 14px}
+.search span{color:var(--ai)}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--fg);font:inherit;padding:11px 0;outline:none}
+.grid{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+@media (max-width:640px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card h3{font-size:.92rem}.card .in{padding:10px}.term .bar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--panel);border-radius:16px;overflow:hidden;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--ai);transform:translateY(-2px)}
+.card .th{aspect-ratio:4/5;background:#000 center 6%/cover no-repeat}
+.card .in{padding:12px 14px 16px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:1.02rem;line-height:1.45;font-weight:800}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.82rem;color:var(--dim)}
+.badge{display:inline-block;border-radius:6px;padding:1px 8px;font-size:.78rem;font-weight:800;color:#0b0b0b}
+.badge.ai{background:var(--ai)}.badge.pro{background:var(--pro)}.badge.news{background:var(--news)}
+.badge.base{background:none;color:var(--base);border:1px solid var(--base)}.badge.tip{background:none;color:var(--tip);border:1px solid var(--tip)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tags a,.tags span{font-size:.8rem;color:var(--sub);text-decoration:none}
+.empty{color:var(--dim);padding:24px 0}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{white-space:nowrap;text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--dim);font-weight:600;font-size:.84rem}
+td.w{color:var(--ai);width:3.5em}td a{color:var(--ai)}td .no{color:var(--dim)}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:.88rem;display:flex;gap:16px;flex-wrap:wrap}
+footer a{color:var(--dim)}
+/* 글 */
+.post{max-width:760px}
+.crumb{overflow-wrap:anywhere;color:var(--dim);font-size:.88rem;text-decoration:none}.crumb:hover{color:var(--ai)}
+.post h1{overflow-wrap:anywhere;font-size:1.75rem;line-height:1.35;margin:10px 0 6px;font-weight:900;letter-spacing:-.01em}
+.post .en{color:var(--dim);margin:0 0 18px;font-size:.92rem}
+.video{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;margin:18px 0}
+.video iframe{width:300px;max-width:100%;aspect-ratio:9/16;border:1px solid var(--line);border-radius:16px;background:#000}
+.video .lead{flex:1 1 240px;min-width:0}
+.lead p{margin:0 0 12px}
+.facts{margin:14px 0 0;padding:12px 16px;border-left:3px solid var(--ai);background:var(--panel);border-radius:0 10px 10px 0;list-style:none}
+.facts li{margin:4px 0}
+.src{color:var(--dim);font-size:.86rem;margin-top:10px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.steps li:before{content:counter(s,decimal-leading-zero);font-family:"JetBrains Mono",monospace;color:var(--ai);font-weight:700}
+.memo{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px 18px}
+.memo h3{margin:0 0 8px;font-size:1.02rem}.memo p{margin:6px 0;color:var(--sub)}
+.code{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--ai);border-radius:14px;padding:14px 18px;text-decoration:none}
+.code b{color:var(--ai)}
+.answer{font-size:1.06rem;font-weight:600}
+.nums td{white-space:normal;vertical-align:top}.nums td:first-child{color:var(--sub)}.nums a{color:var(--ai)}
+.faq dt{font-weight:800;margin-top:14px}.faq dt:before{content:"Q. ";color:var(--ai)}.faq dd{margin:4px 0 0;color:var(--sub)}
+.steps a{color:var(--ai);text-decoration:none;font-family:"JetBrains Mono",monospace}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.rel .card .th{aspect-ratio:16/10}
+@media (max-width:640px){.links{margin-left:0}.top h1{font-size:1.7rem}.post h1{font-size:1.45rem}.video iframe{width:100%;max-width:340px;margin:0 auto;display:block}.video{display:block}}
+</style></head><body><main><div class="top"><a data-track="home" href="/"><img src="/profile.png" alt="범생코드"></a><div><h1>범생<span>코드</span></h1><p>매일 쓰는 기술 뒤의 구조를 그림으로</p></div><nav class="links"><a data-track="yt_channel" href="https://www.youtube.com/@범생코드">유튜브</a><a data-track="instagram" href="https://www.instagram.com/beomsaeng.code/">인스타그램</a><a data-track="code_repo" href="https://github.com/beomsaengcode/beomsaeng-code">코드</a></nav></div><h2><b>없는 쪽이에요</b></h2><p class="empty">주소가 바뀌었거나 지워진 글이에요. <a data-track="home" href="/">첫 화면</a>에서 제목이나 키워드로 찾아 보세요.</p><footer><span>© 범생코드</span><a data-track="code_repo" href="https://github.com/beomsaengcode/beomsaeng-code">코드 저장소 (MIT)</a><a data-track="privacy" href="/privacy/">개인정보처리방침</a></footer></main></body></html>
