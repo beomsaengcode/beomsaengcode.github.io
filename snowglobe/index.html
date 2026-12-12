@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><!--bs-measure--><script async src="https://www.googletagmanager.com/gtag/js?id=G-4T5LH9291H"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-4T5LH9291H');window.bsSend=function(e,p){p.transport_type='beacon';gtag('event',e,p)}</script><script>(function(){
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><!--bs-measure--><script async src="https://www.googletagmanager.com/gtag/js?id=G-4T5LH9291H"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-4T5LH9291H',{"send_page_view": false});window.bsSend=function(e,p,done){p.transport_type='beacon';p.event_callback=done||function(){};p.event_timeout=800;gtag('event',e,p)}</script><script>(function(){
 var AI=['chatgpt.com','chat.openai.com','perplexity.ai','gemini.google.com','copilot.microsoft.com','claude.ai'],
 AIN=['chatgpt','openai','perplexity','gemini','copilot','claude'];
 function hostOf(u){try{return new URL(u).hostname.toLowerCase().replace(/^www\./,'')}catch(e){return ''}}
@@ -13,11 +13,16 @@ try{utm=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase
 if(!utm&&ref&&ref===own){landing=false;try{g=sessionStorage.getItem('bs_src')}catch(e){}g=g||'direct'}
 else{g=group(utm||ref);try{sessionStorage.setItem('bs_src',g)}catch(e){}}
 window.bsSource=g;
-function send(e,p){if(typeof window.bsSend==='function'){try{window.bsSend(e,p)}catch(x){}}}
-if(landing)send('visit',{source_group:g,page_location:location.href});
+function on(){return typeof window.bsSend==='function'}
+function send(e,p,done){if(on()){try{window.bsSend(e,p,done);return}catch(x){}}if(done)done()}
+send('page_view',{source_group:g});
+if(landing)send('site_visit',{source_group:g});
 document.addEventListener('click',function(ev){var t=ev.target,el=t&&t.closest?t.closest('[data-track]'):null;if(!el)return;
-send('site_click',{track:el.getAttribute('data-track'),link_url:el.href||el.getAttribute('data-t')||el.getAttribute('data-k')||'',
-page_location:location.href,source_group:g})},true)})()</script><!--/bs-measure--><meta name="viewport" content="width=device-width,initial-scale=1">
+var p={track_name:el.getAttribute('data-track'),link_url:el.href||el.getAttribute('data-t')||el.getAttribute('data-k')||'',source_group:g};
+var leave=on()&&el.href&&!ev.defaultPrevented&&ev.button===0&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)&&(!el.target||el.target==='_self')&&!el.hasAttribute('download');
+if(!leave){send('site_click',p);return}
+ev.preventDefault();var u=el.href,gone=false;function go(){if(!gone){gone=true;location.href=u}}
+setTimeout(go,900);send('site_click',p,go)},true)})()</script><!--/bs-measure--><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>같은 주문 8번: 스노우볼로 보는 Fable 5.2 · Opus 5.5 생각 강도 | 범생코드</title>
 <meta name="description" content="크리스마스 스노우볼을 같은 주문으로 8번 만들게 했어요. 모델 2개, 생각 강도 4단계. 직접 돌려 보고 시간·토큰·값을 비교해 보세요.">
 <style>
