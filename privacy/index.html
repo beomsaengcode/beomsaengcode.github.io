@@ -1,4 +1,23 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><!--bs-measure--><script>(function(){
+var AI=['chatgpt.com','chat.openai.com','perplexity.ai','gemini.google.com','copilot.microsoft.com','claude.ai'],
+AIN=['chatgpt','openai','perplexity','gemini','copilot','claude'];
+function hostOf(u){try{return new URL(u).hostname.toLowerCase().replace(/^www\./,'')}catch(e){return ''}}
+function has(s,list){return list.some(function(a){return s===a||s.slice(-a.length-1)==='.'+a})}
+function group(s){if(!s)return 'direct';
+if(has(s,AI)||AIN.indexOf(s)>=0)return 'ai';
+if(/(^|\.)(youtube\.com|youtu\.be)$/.test(s)||s==='youtube')return 'youtube';
+if(/(^|\.)(google\.[a-z.]+|naver\.com|daum\.net|bing\.com)$/.test(s)||/^(google|naver|daum|bing)$/.test(s))return 'search';
+return 'other'}
+var own=location.hostname.toLowerCase().replace(/^www\./,''),ref=hostOf(document.referrer),utm='',g=null,landing=true;
+try{utm=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase().replace(/^www\./,'')}catch(e){}
+if(!utm&&ref&&ref===own){landing=false;try{g=sessionStorage.getItem('bs_src')}catch(e){}g=g||'direct'}
+else{g=group(utm||ref);try{sessionStorage.setItem('bs_src',g)}catch(e){}}
+window.bsSource=g;
+function send(e,p){if(typeof window.bsSend==='function'){try{window.bsSend(e,p)}catch(x){}}}
+if(landing)send('visit',{source_group:g,page_location:location.href});
+document.addEventListener('click',function(ev){var t=ev.target,el=t&&t.closest?t.closest('[data-track]'):null;if(!el)return;
+send('site_click',{track:el.getAttribute('data-track'),link_url:el.href||el.getAttribute('data-t')||el.getAttribute('data-k')||'',
+page_location:location.href,source_group:g})},true)})()</script><!--/bs-measure--><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>개인정보처리방침 | 범생코드</title>
 <style>body{margin:0;background:#07090b;color:#e8edf2;font:16px/1.75 Pretendard,"Malgun Gothic",sans-serif}main{max-width:720px;margin:0 auto;padding:32px 16px 60px}h1{font-size:1.6rem}h2{font-size:1.1rem;margin-top:1.8em;color:#3dff8b}a{color:#3dff8b}</style></head>
 <body><main>
@@ -14,5 +33,5 @@
 <p>'범생코드 업로더'가 Google API에서 받은 정보의 사용은 Limited Use 요구 사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
 <h2>4. 문의</h2>
 <p>beomsaengcode@gmail.com</p>
-<p><a href="/">← 범생코드</a></p>
+<p><a data-track="home" href="/">← 범생코드</a></p>
 </main></body></html>
