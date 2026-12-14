@@ -1,0 +1,116 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><!--bs-measure--><script>(function(){try{var q=new URLSearchParams(location.search).get('kv_off');if(q==='1')localStorage.setItem('kv_off','1');if(q==='0')localStorage.removeItem('kv_off');window.bsOff=localStorage.getItem('kv_off')==='1'}catch(e){}})()</script><script>if(!window.bsOff){(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-4T5LH9291H';document.head.appendChild(s)})();window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-4T5LH9291H',{"send_page_view": false, "site": "it"});window.bsSend=function(e,p,done){p.transport_type='beacon';p.event_callback=done||function(){};p.event_timeout=800;gtag('event',e,p)}}</script><script>(function(){if(window.bsOff)return;
+var AI=['chatgpt.com','chat.openai.com','openai.com','perplexity.ai','gemini.google.com','copilot.microsoft.com','claude.ai',
+'wrtn.ai','clova-x.naver.com','cue.search.naver.com','grok.com','x.ai','chat.deepseek.com','you.com','phind.com','genspark.ai',
+'felo.ai','kagi.com','meta.ai','chat.mistral.ai'],AIN=['chatgpt','perplexity','gemini','copilot','claude'],
+EXTRA={yt_video:'video_click',yt_chapter:'video_click',code_repo:'code_click',code_post:'code_click',code_week:'code_click'};
+function hostOf(u){try{return new URL(u).hostname.toLowerCase().replace(/^www\./,'')}catch(e){return ''}}
+function aiOf(s){for(var i=0;i<AI.length;i++){var a=AI[i];if(s===a||s.slice(-a.length-1)==='.'+a)return a}return AIN.indexOf(s)>=0?s:''}
+function group(s){if(!s)return 'direct';if(aiOf(s))return 'ai';
+if(/(^|\.)(youtube\.com|youtu\.be)$/.test(s)||s==='youtube')return 'youtube';
+if(/(^|\.)(google|yahoo)\.[a-z.]+$/.test(s)||/(^|\.)(naver\.com|daum\.net|bing\.com|zum\.com|duckduckgo\.com)$/.test(s)
+||/^(google|naver|daum|bing|zum|duckduckgo|yahoo)$/.test(s))return 'search';
+return 'other'}
+var own=location.hostname.toLowerCase().replace(/^www\./,''),ref=hostOf(document.referrer),utm='',g=null,ai='',landing=true;
+try{utm=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase().replace(/^www\./,'')}catch(e){}
+if(!utm&&ref&&ref===own){landing=false;try{g=sessionStorage.getItem('bs_src');ai=sessionStorage.getItem('bs_ai')||''}catch(e){}g=g||'direct'}
+else{g=group(utm||ref);ai=g==='ai'?aiOf(utm||ref):'';try{sessionStorage.setItem('bs_src',g);sessionStorage.setItem('bs_ai',ai)}catch(e){}}
+window.bsSource=g;window.bsAi=ai;
+function base(){var p={source_group:g};if(ai)p.ai_source=ai;return p}
+function on(){return typeof window.bsSend==='function'}
+function send(e,p,done){if(on()){try{window.bsSend(e,p,done);return}catch(x){}}if(done)done()}
+var pv=base();if(window.bsNotFound)pv.not_found=1;send('page_view',pv);
+if(landing)send('site_visit',base());
+document.addEventListener('click',function(ev){var t=ev.target,el=t&&t.closest?t.closest('[data-track]'):null;if(!el)return;
+var n=el.getAttribute('data-track'),x=EXTRA[n];
+function p(){var o=base();o.track_name=n;o.link_url=el.href||el.getAttribute('data-t')||el.getAttribute('data-k')||'';return o}
+var leave=on()&&el.href&&!ev.defaultPrevented&&ev.button===0&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)&&(!el.target||el.target==='_self')&&!el.hasAttribute('download');
+if(x)send(x,p());
+if(!leave){send('site_click',p());return}
+ev.preventDefault();var u=el.href,gone=false;function go(){if(!gone){gone=true;location.href=u}}
+setTimeout(go,900);send('site_click',p(),go)},true)})()</script><!--/bs-measure--><meta name="viewport" content="width=device-width,initial-scale=1"><title>무료 AI는 3년 동안 얼마나 좋아졌나요? · 범생코드</title><meta name="description" content="AI 발전속도를 같은 노트북, 같은 문제로 재 봤어요. 3년 전 무료 AI는 계산 문제 10개 중 1개를 맞혔고, 지금 무료 AI는 10개를 다 맞혀요. 2023년 7월부터 올해까지 해마다 나온 무료 AI 여섯 개(Llama 2 · Mistral · Llama 3 · "><link rel="canonical" href="https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/"><meta property="og:title" content="무료 AI는 3년 동안 얼마나 좋아졌나요? · 범생코드"><meta property="og:description" content="AI 발전속도를 같은 노트북, 같은 문제로 재 봤어요. 3년 전 무료 AI는 계산 문제 10개 중 1개를 맞혔고, 지금 무료 AI는 10개를 다 맞혀요. 2023년 7월부터 올해까지 해마다 나온 무료 AI 여섯 개(Llama 2 · Mistral · Llama 3 · "><meta property="og:url" content="https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/"><meta property="og:site_name" content="범생코드"><meta property="og:type" content="article"><meta property="og:image" content="https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/thumb.webp"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/#article", "headline": "무료 AI는 3년 동안 얼마나 좋아졌나요?", "description": "AI 발전속도를 같은 노트북, 같은 문제로 재 봤어요. 3년 전 무료 AI는 계산 문제 10개 중 1개를 맞혔고, 지금 무료 AI는 10개를 다 맞혀요. 2023년 7월부터 올해까지 해마다 나온 무료 AI 여섯 개(Llama 2 · Mistral · Llama 3 · Qwen 2.5 · Gemma 3 · Gemma 4)를 제 노트북(RTX 3070 8GB, Ollama)에서 문제 일곱 가지로, 세 번씩 돌렸어요.", "inLanguage": "ko", "datePublished": "2026-12-14T10:00:00+09:00", "dateModified": "2026-12-14T10:00:00+09:00", "image": "https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/thumb.webp", "mainEntityOfPage": "https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/", "keywords": "ai 발전속도, ai 발전, 로컬 llm, 무료 ai", "author": {"@type": "Organization", "@id": "https://beomsaengcode.github.io/#org", "name": "범생코드", "url": "https://beomsaengcode.github.io/", "logo": "https://beomsaengcode.github.io/profile.png", "sameAs": ["https://www.youtube.com/@범생코드", "https://www.instagram.com/beomsaeng.code/", "https://github.com/beomsaengcode"]}, "publisher": {"@id": "https://beomsaengcode.github.io/#org"}, "video": {"@id": "https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/#video"}}, {"@type": "VideoObject", "@id": "https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/#video", "name": "AI 발전속도, 계산 문제 1개가 10개 되기까지 3년", "description": "AI 발전속도를 같은 노트북, 같은 문제로 재 봤어요. 3년 전 무료 AI는 계산 문제 10개 중 1개를 맞혔고, 지금 무료 AI는 10개를 다 맞혀요. 2023년 7월부터 올해까지 해마다 나온 무료 AI 여섯 개(Llama 2 · Mistral · Llama 3 · ", "thumbnailUrl": "https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/thumb.webp", "uploadDate": "2026-12-14T10:00:00+09:00", "embedUrl": "https://www.youtube.com/embed/LyKVVaBicpk", "url": "https://www.youtube.com/watch?v=LyKVVaBicpk", "inLanguage": "ko"}, {"@type": "FAQPage", "@id": "https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/#faq", "mainEntity": [{"@type": "Question", "name": "계산 문제는 얼마나 늘었나요?", "acceptedAnswer": {"@type": "Answer", "text": "계산 10문제에서 2023년 7월 Llama 2는 평균 1개, Gemma 4는 10개를 맞혔어요. 같은 노트북(RTX 3070 8GB, Ollama)에서 세 번씩 돌린 평균이에요."}}, {"@type": "Question", "name": "지금 무료 AI에게 맡겨도 되는 일은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "계산, 한국어 글, 작은 게임은 최신 모델로 맡겨도 돼요. 문서 주고 묻기, 주문 정리, 요약은 작은 모델로도 충분해요."}}, {"@type": "Question", "name": "아직 사람이 봐야 하는 일은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "조건이 얽힌 코드예요. 뱀 게임은 Gemma 4도 3번 중 0번이라 꼭 직접 눌러 봐야 해요."}}]}]}</script><link rel="icon" href="/profile.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><style>
+:root{--bg:#07090b;--panel:#0d1216;--panel2:#11181d;--line:#1f282f;--fg:#e8edf2;--sub:#a3adb9;--dim:#6b7684;
+--ai:#3dff8b;--pro:#ffb020;--news:#ff6b6b;--base:#e8edf2;--tip:#3dff8b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Pretendard,"Malgun Gothic",sans-serif;
+background-image:radial-gradient(rgba(61,255,139,.05) 1.5px,transparent 1.5px);background-size:28px 28px}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",Consolas,monospace}
+main{min-width:0;overflow-x:hidden;max-width:1040px;margin:0 auto;padding:32px 16px 72px}
+.top{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.top img{width:84px;height:84px;border-radius:20px;border:3px solid var(--ai)}
+.top h1{margin:0;font-size:2rem;font-weight:900;letter-spacing:-.02em}.top h1 span{color:var(--ai)}
+.top p{margin:2px 0 0;color:var(--sub)}
+.links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.links a{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 14px;text-decoration:none;font-weight:700;font-size:.92rem}
+.links a:hover{border-color:var(--ai);color:var(--ai)}
+.term{margin:28px 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+.term .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;background:var(--panel2);border-bottom:1px solid var(--line);color:var(--dim);font-size:.85rem}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#2a333b}.term .bar i:first-child{background:#ff6b6b}.term .bar i:nth-child(2){background:#ffb020}.term .bar i:nth-child(3){background:#3dff8b}
+.term .bar span{margin-left:8px}
+.term ol{list-style:none;margin:0;padding:10px 0}
+.term li a{display:flex;gap:12px;padding:5px 16px;text-decoration:none;font-size:.93rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.term li a:hover{background:var(--panel2)}
+.term .h{color:var(--pro)}.term .t{flex:none}.term .m{overflow:hidden;text-overflow:ellipsis}
+h2{font-size:1.05rem;margin:44px 0 14px;color:var(--sub);font-weight:700}
+h2 b{color:var(--fg)}
+.tabs,.kw{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button,.kw button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--sub);border-radius:999px;padding:6px 14px;font-size:.92rem;font-weight:700}
+.tabs button[aria-pressed=true],.kw button[aria-pressed=true]{color:#06110a;background:var(--ai);border-color:var(--ai)}
+.kw{margin-top:10px}.kw button{font-weight:500;padding:4px 12px;font-size:.86rem}
+.kw button small{color:var(--dim);margin-left:4px}.kw button[aria-pressed=true] small{color:#06110a}
+.search{margin-top:14px;display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:0 14px}
+.search span{color:var(--ai)}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--fg);font:inherit;padding:11px 0;outline:none}
+.grid{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+@media (max-width:640px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card h3{font-size:.92rem}.card .in{padding:10px}.term .bar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--panel);border-radius:16px;overflow:hidden;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--ai);transform:translateY(-2px)}
+.card .th{aspect-ratio:4/5;background:#000 center 6%/cover no-repeat}
+.card .in{padding:12px 14px 16px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:1.02rem;line-height:1.45;font-weight:800}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.82rem;color:var(--dim)}
+.badge{display:inline-block;border-radius:6px;padding:1px 8px;font-size:.78rem;font-weight:800;color:#0b0b0b}
+.badge.ai{background:var(--ai)}.badge.pro{background:var(--pro)}.badge.news{background:var(--news)}
+.badge.base{background:none;color:var(--base);border:1px solid var(--base)}.badge.tip{background:none;color:var(--tip);border:1px solid var(--tip)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tags a,.tags span{font-size:.8rem;color:var(--sub);text-decoration:none}
+.empty{color:var(--dim);padding:24px 0}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{white-space:nowrap;text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--dim);font-weight:600;font-size:.84rem}
+td.w{color:var(--ai);width:3.5em}td a{color:var(--ai)}td .no{color:var(--dim)}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:.88rem;display:flex;gap:16px;flex-wrap:wrap}
+footer a{color:var(--dim)}
+/* 글 */
+.post{max-width:760px}
+.crumb{overflow-wrap:anywhere;color:var(--dim);font-size:.88rem;text-decoration:none}.crumb:hover{color:var(--ai)}
+.post h1{overflow-wrap:anywhere;font-size:1.75rem;line-height:1.35;margin:10px 0 6px;font-weight:900;letter-spacing:-.01em}
+.post .en{color:var(--dim);margin:0 0 18px;font-size:.92rem}
+.video{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;margin:18px 0}
+.video iframe{width:300px;max-width:100%;aspect-ratio:9/16;border:1px solid var(--line);border-radius:16px;background:#000}
+.video .lead{flex:1 1 240px;min-width:0}
+.lead p{margin:0 0 12px}
+.facts{margin:14px 0 0;padding:12px 16px;border-left:3px solid var(--ai);background:var(--panel);border-radius:0 10px 10px 0;list-style:none}
+.facts li{margin:4px 0}
+.src{color:var(--dim);font-size:.86rem;margin-top:10px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.steps li:before{content:counter(s,decimal-leading-zero);font-family:"JetBrains Mono",monospace;color:var(--ai);font-weight:700}
+.memo{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px 18px}
+.memo h3{margin:0 0 8px;font-size:1.02rem}.memo p{margin:6px 0;color:var(--sub)}
+.code{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--ai);border-radius:14px;padding:14px 18px;text-decoration:none}
+.code b{color:var(--ai)}
+.answer{font-size:1.06rem;font-weight:600}
+.nums td{white-space:normal;vertical-align:top}.nums td:first-child{color:var(--sub)}.nums a{color:var(--ai)}
+.faq dt{font-weight:800;margin-top:14px}.faq dt:before{content:"Q. ";color:var(--ai)}.faq dd{margin:4px 0 0;color:var(--sub)}
+.steps a{color:var(--ai);text-decoration:none;font-family:"JetBrains Mono",monospace}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.rel .card .th{aspect-ratio:16/10}
+@media (max-width:640px){.links{margin-left:0}.top h1{font-size:1.7rem}.post h1{font-size:1.45rem}.video iframe{width:100%;max-width:340px;margin:0 auto;display:block}.video{display:block}}
+</style></head><body><main class="post"><div class="top"><a data-track="home" href="/"><img src="/profile.png" alt="범생코드"></a><div><h1>범생<span>코드</span></h1><p>매일 쓰는 기술 뒤의 구조를 그림으로</p></div><nav class="links"><a data-track="yt_channel" href="https://www.youtube.com/@범생코드">유튜브</a><a data-track="instagram" href="https://www.instagram.com/beomsaeng.code/">인스타그램</a><a data-track="code_repo" href="https://github.com/beomsaengcode/beomsaeng-code">코드</a></nav></div>
+<p style="margin-top:28px"><a class="crumb mono" data-track="home" href="/">~/beomsaengcode/posts/20261214-LyKVVaBicpk</a></p>
+<div class="meta"><span class="badge ai">롱폼</span><span class="mono">2026.12.14</span><span class="tags"><a data-track="tag" href="/#ai 발전속도">#ai 발전속도</a><a data-track="tag" href="/#ai 발전">#ai 발전</a><a data-track="tag" href="/#로컬 llm">#로컬 llm</a><a data-track="tag" href="/#무료 ai">#무료 ai</a></span></div>
+<h1>무료 AI는 3년 동안 얼마나 좋아졌나요?</h1><p class="en">영상 제목: AI 발전속도, 계산 문제 1개가 10개 되기까지 3년</p><p class="en">Local LLM comparison: 6 free AI models from 2023 to 2026 on one laptop</p>
+<div class="video"><iframe src="https://www.youtube.com/embed/LyKVVaBicpk" title="AI 발전속도, 계산 문제 1개가 10개 되기까지 3년" loading="lazy" allowfullscreen></iframe>
+<div class="lead"><p class="answer">AI 발전속도를 같은 노트북, 같은 문제로 재 봤어요. 3년 전 무료 AI는 계산 문제 10개 중 1개를 맞혔고, 지금 무료 AI는 10개를 다 맞혀요. 2023년 7월부터 올해까지 해마다 나온 무료 AI 여섯 개(Llama 2 · Mistral · Llama 3 · Qwen 2.5 · Gemma 3 · Gemma 4)를 제 노트북(RTX 3070 8GB, Ollama)에서 문제 일곱 가지로, 세 번씩 돌렸어요.</p><p class="src">작성일 2026-12-14 · 숫자 기준일 2026-12-03</p><p>무료 AI에게 맡길 일, 세 칸</p><p>1. 크게 오른 일(계산 · 한국어 글 · 작은 게임): 최신 모델로 맡겨도 돼요</p><p>2. 일찍 끝난 일(문서 주고 묻기 · 주문 정리 · 요약): 작은 모델로도 충분해요</p><p>3. 아직 사람이 봐야 하는 일(조건이 얽힌 코드): 꼭 직접 눌러 보세요</p><p>측정: 2026-12-03, RTX 3070 8GB, Ollama, temperature 0.7, seed 1 · 2 · 3(규정 질문은 temperature 0). 유료 API는 안 썼어요.</p><p>한계: 판정은 정해 둔 규칙이라 한국어가 조금 어색한 정도는 숫자에 안 잡혀요. 그해의 ChatGPT가 아니라 그해에 나온 무료 AI예요.</p><p>다음 편: n8n 자동화, 이제 AI 에이전트한테 말로 시키면 될까?</p>
+<p class="src"><a data-track="yt_video" href="https://youtu.be/LyKVVaBicpk">유튜브에서 보기</a> · <a data-track="ig_reel" href="https://www.instagram.com/reel/Dg6OhDLgqQj/">인스타 릴스</a></p></div></div>
+<h2><b>숫자로 보면 얼마예요?</b></h2><div class="wrap"><table class="nums"><thead><tr><th>항목</th><th>값</th><th>기준일</th><th>출처</th></tr></thead><tbody><tr><td>계산 10문제(할인 · 부가세 · 날짜 · 환전)</td><td>평균 1 → 5.3 → 6.7 → 7.7 → 6.7 → 10개. 2025년 Gemma 3는 작은 모델이라 내려갔어요</td><td class="mono">2026-12-03</td><td>영상 참고</td></tr><tr><td>회사 규정 질문 10개</td><td>Llama 2는 1개, 규정에 없는 숫자를 3번 지어냄. 두 달 뒤 Mistral부터 모두 9개</td><td class="mono">2026-12-03</td><td>영상 참고</td></tr><tr><td>한국어 사과 메일</td><td>Llama 2 · Llama 3은 한국어로 부탁해도 영어가 섞임. 2024년 9월 Qwen 2.5부터 영어 0</td><td class="mono">2026-12-03</td><td>영상 참고</td></tr><tr><td>공 튀기기 게임</td><td>스페이스 반응 Llama 2 0번 → Gemma 4 3번 중 3번</td><td class="mono">2026-12-03</td><td>영상 참고</td></tr><tr><td>뱀 게임</td><td>Gemma 4는 3번 중 0번. 화면은 가장 깔끔했는데 시작 버튼이 숨은 게임 오버 화면 안에 있었어요</td><td class="mono">2026-12-03</td><td>영상 참고</td></tr><tr><td>주문 문장 정리(30칸)</td><td>3년 전 Llama 2도 29칸, 30칸은 Gemma 4만</td><td class="mono">2026-12-03</td><td>영상 참고</td></tr><tr><td>속도</td><td>대부분 1초에 60~90개 글자 조각, Gemma 4만 156.6개</td><td class="mono">2026-12-03</td><td>영상 참고</td></tr></tbody></table></div><h2><b>영상은 어떤 순서로 설명해요?</b></h2><ol class="steps"><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=0">0:00</a> 결과 먼저</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=36">0:36</a> 어떻게 쟀어요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=121">2:01</a> 계산 문제는 몇 개 맞혔어요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=208">3:28</a> 회사 규정을 주고 물어보면요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=280">4:40</a> 한국어로 메일을 쓰게 하면요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=363">6:03</a> 공 튀기기 게임을 만들게 하면요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=432">7:12</a> 뱀 게임은요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=528">8:48</a> 주문을 정리하게 하면요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=611">10:11</a> 속도는 얼마나 빨라졌어요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=677">11:17</a> 숫자로 정리하면요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=741">12:21</a> 회사에서 쓰려면요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=809">13:29</a> 최신이 늘 나아요?</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/LyKVVaBicpk?t=856">14:16</a> 끝</span></li></ol><h2><b>영상에 다 못 넣은 것은요?</b></h2><div class="memo"><h3>무료 AI에게 맡길 일, 세 칸 (저장용)</h3><p>1. 크게 오른 일(계산 · 한국어 글 · 작은 게임): 최신 모델로</p><p>2. 일찍 끝난 일(문서 주고 묻기 · 주문 정리 · 요약): 작은 모델로도</p><p>3. 아직 사람이 봐야 하는 일(조건이 얽힌 코드): 직접 눌러 보기</p></div><h2><b>묻고 답하기</b></h2><dl class="faq"><dt>계산 문제는 얼마나 늘었나요?</dt><dd>계산 10문제에서 2023년 7월 Llama 2는 평균 1개, Gemma 4는 10개를 맞혔어요. 같은 노트북(RTX 3070 8GB, Ollama)에서 세 번씩 돌린 평균이에요.</dd><dt>지금 무료 AI에게 맡겨도 되는 일은 무엇인가요?</dt><dd>계산, 한국어 글, 작은 게임은 최신 모델로 맡겨도 돼요. 문서 주고 묻기, 주문 정리, 요약은 작은 모델로도 충분해요.</dd><dt>아직 사람이 봐야 하는 일은 무엇인가요?</dt><dd>조건이 얽힌 코드예요. 뱀 게임은 Gemma 4도 3번 중 0번이라 꼭 직접 눌러 봐야 해요.</dd></dl><footer><span>© 범생코드</span><a data-track="code_repo" href="https://github.com/beomsaengcode/beomsaeng-code">코드 저장소 (MIT)</a><a data-track="privacy" href="/privacy/">개인정보처리방침</a></footer></main></body></html>
