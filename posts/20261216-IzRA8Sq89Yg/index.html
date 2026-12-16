@@ -1,0 +1,116 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><!--bs-measure--><script>(function(){try{var q=new URLSearchParams(location.search).get('kv_off');if(q==='1')localStorage.setItem('kv_off','1');if(q==='0')localStorage.removeItem('kv_off');window.bsOff=localStorage.getItem('kv_off')==='1'}catch(e){}})()</script><script>if(!window.bsOff){(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-4T5LH9291H';document.head.appendChild(s)})();window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-4T5LH9291H',{"send_page_view": false, "site": "it"});window.bsSend=function(e,p,done){p.transport_type='beacon';p.event_callback=done||function(){};p.event_timeout=800;gtag('event',e,p)}}</script><script>(function(){if(window.bsOff)return;
+var AI=['chatgpt.com','chat.openai.com','openai.com','perplexity.ai','gemini.google.com','copilot.microsoft.com','claude.ai',
+'wrtn.ai','clova-x.naver.com','cue.search.naver.com','grok.com','x.ai','chat.deepseek.com','you.com','phind.com','genspark.ai',
+'felo.ai','kagi.com','meta.ai','chat.mistral.ai'],AIN=['chatgpt','perplexity','gemini','copilot','claude'],
+EXTRA={yt_video:'video_click',yt_chapter:'video_click',code_repo:'code_click',code_post:'code_click',code_week:'code_click'};
+function hostOf(u){try{return new URL(u).hostname.toLowerCase().replace(/^www\./,'')}catch(e){return ''}}
+function aiOf(s){for(var i=0;i<AI.length;i++){var a=AI[i];if(s===a||s.slice(-a.length-1)==='.'+a)return a}return AIN.indexOf(s)>=0?s:''}
+function group(s){if(!s)return 'direct';if(aiOf(s))return 'ai';
+if(/(^|\.)(youtube\.com|youtu\.be)$/.test(s)||s==='youtube')return 'youtube';
+if(/(^|\.)(google|yahoo)\.[a-z.]+$/.test(s)||/(^|\.)(naver\.com|daum\.net|bing\.com|zum\.com|duckduckgo\.com)$/.test(s)
+||/^(google|naver|daum|bing|zum|duckduckgo|yahoo)$/.test(s))return 'search';
+return 'other'}
+var own=location.hostname.toLowerCase().replace(/^www\./,''),ref=hostOf(document.referrer),utm='',g=null,ai='',landing=true;
+try{utm=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase().replace(/^www\./,'')}catch(e){}
+if(!utm&&ref&&ref===own){landing=false;try{g=sessionStorage.getItem('bs_src');ai=sessionStorage.getItem('bs_ai')||''}catch(e){}g=g||'direct'}
+else{g=group(utm||ref);ai=g==='ai'?aiOf(utm||ref):'';try{sessionStorage.setItem('bs_src',g);sessionStorage.setItem('bs_ai',ai)}catch(e){}}
+window.bsSource=g;window.bsAi=ai;
+function base(){var p={source_group:g};if(ai)p.ai_source=ai;return p}
+function on(){return typeof window.bsSend==='function'}
+function send(e,p,done){if(on()){try{window.bsSend(e,p,done);return}catch(x){}}if(done)done()}
+var pv=base();if(window.bsNotFound)pv.not_found=1;send('page_view',pv);
+if(landing)send('site_visit',base());
+document.addEventListener('click',function(ev){var t=ev.target,el=t&&t.closest?t.closest('[data-track]'):null;if(!el)return;
+var n=el.getAttribute('data-track'),x=EXTRA[n];
+function p(){var o=base();o.track_name=n;o.link_url=el.href||el.getAttribute('data-t')||el.getAttribute('data-k')||'';return o}
+var leave=on()&&el.href&&!ev.defaultPrevented&&ev.button===0&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)&&(!el.target||el.target==='_self')&&!el.hasAttribute('download');
+if(x)send(x,p());
+if(!leave){send('site_click',p());return}
+ev.preventDefault();var u=el.href,gone=false;function go(){if(!gone){gone=true;location.href=u}}
+setTimeout(go,900);send('site_click',p(),go)},true)})()</script><!--/bs-measure--><meta name="viewport" content="width=device-width,initial-scale=1"><title>모두의ai 성능, 해외 유료 AI의 90%가 맞나요? · 범생코드</title><meta name="description" content="모두의ai 성능, 해외 유료 AI의 90% 이상이라고 해서(부총리 12/1 국무회의 발언, 측정 기준 미공개) 직접 4문제를 냈어요. 12/16 로그인 없이 에이닷올 · 이음큐브 · Gemini에 같은 질문을 넣었어요."><link rel="canonical" href="https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/"><meta property="og:title" content="모두의ai 성능, 해외 유료 AI의 90%가 맞나요? · 범생코드"><meta property="og:description" content="모두의ai 성능, 해외 유료 AI의 90% 이상이라고 해서(부총리 12/1 국무회의 발언, 측정 기준 미공개) 직접 4문제를 냈어요. 12/16 로그인 없이 에이닷올 · 이음큐브 · Gemini에 같은 질문을 넣었어요."><meta property="og:url" content="https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/"><meta property="og:site_name" content="범생코드"><meta property="og:type" content="article"><meta property="og:image" content="https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/thumb.webp"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/#article", "headline": "모두의ai 성능, 해외 유료 AI의 90%가 맞나요?", "description": "모두의ai 성능, 해외 유료 AI의 90% 이상이라고 해서(부총리 12/1 국무회의 발언, 측정 기준 미공개) 직접 4문제를 냈어요. 12/16 로그인 없이 에이닷올 · 이음큐브 · Gemini에 같은 질문을 넣었어요.", "inLanguage": "ko", "datePublished": "2026-12-16T11:00:00+09:00", "dateModified": "2026-12-16T11:00:00+09:00", "image": "https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/thumb.webp", "mainEntityOfPage": "https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/", "keywords": "모두의ai, 이음큐브, 에이닷올, AI 성능 비교", "author": {"@type": "Organization", "@id": "https://beomsaengcode.github.io/#org", "name": "범생코드", "url": "https://beomsaengcode.github.io/", "logo": "https://beomsaengcode.github.io/profile.png", "sameAs": ["https://www.youtube.com/@범생코드", "https://www.instagram.com/beomsaeng.code/", "https://github.com/beomsaengcode"]}, "publisher": {"@id": "https://beomsaengcode.github.io/#org"}, "video": {"@id": "https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/#video"}}, {"@type": "VideoObject", "@id": "https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/#video", "name": "모두의ai 성능, 4문제 시켜 봤더니", "description": "모두의ai 성능, 해외 유료 AI의 90% 이상이라고 해서(부총리 12/1 국무회의 발언, 측정 기준 미공개) 직접 4문제를 냈어요. 12/16 로그인 없이 에이닷올 · 이음큐브 · Gemini에 같은 질문을 넣었어요.", "thumbnailUrl": "https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/thumb.webp", "uploadDate": "2026-12-16T11:00:00+09:00", "embedUrl": "https://www.youtube.com/embed/IzRA8Sq89Yg", "url": "https://www.youtube.com/watch?v=IzRA8Sq89Yg", "inLanguage": "ko"}, {"@type": "FAQPage", "@id": "https://beomsaengcode.github.io/posts/20261216-IzRA8Sq89Yg/#faq", "mainEntity": [{"@type": "Question", "name": "모두의ai 서비스는 어떤 문제에서 막혔나요?", "acceptedAnswer": {"@type": "Answer", "text": "12/16 로그인 없이 4문제를 냈을 때 이음큐브는 1부터 100까지 소수 합에서 \"실행 한도를 넘어 결과를 제공할 수 없습니다\"라고 했고, 에이닷올은 코드로 그림 그리기에서 로그인을 요구했어요. 에이닷올과 Gemini는 소수 합 1,060을 맞혔어요."}}, {"@type": "Question", "name": "이음큐브는 코드 작성이 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "코드로 자전거 타는 펠리컨을 그려 달라고 하자 이음큐브는 코드를 끝까지 쓴 뒤 \"코드 작성 기능은 현재 지원하지 않습니다\"라고 답했어요. 그 코드를 돌리면 그림이 실제로 나왔어요."}}, {"@type": "Question", "name": "모두의ai는 정치 질문에 답하나요?", "acceptedAnswer": {"@type": "Answer", "text": "출시 첫날 검열 논란이 된 정치 질문을 12/15 저녁 다시 물었을 때는 다 답했어요. 90% 성능은 부총리 12/1 국무회의 발언이고 측정 기준은 공개되지 않았어요."}}]}]}</script><link rel="icon" href="/profile.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><style>
+:root{--bg:#07090b;--panel:#0d1216;--panel2:#11181d;--line:#1f282f;--fg:#e8edf2;--sub:#a3adb9;--dim:#6b7684;
+--ai:#3dff8b;--pro:#ffb020;--news:#ff6b6b;--base:#e8edf2;--tip:#3dff8b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Pretendard,"Malgun Gothic",sans-serif;
+background-image:radial-gradient(rgba(61,255,139,.05) 1.5px,transparent 1.5px);background-size:28px 28px}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",Consolas,monospace}
+main{min-width:0;overflow-x:hidden;max-width:1040px;margin:0 auto;padding:32px 16px 72px}
+.top{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.top img{width:84px;height:84px;border-radius:20px;border:3px solid var(--ai)}
+.top h1{margin:0;font-size:2rem;font-weight:900;letter-spacing:-.02em}.top h1 span{color:var(--ai)}
+.top p{margin:2px 0 0;color:var(--sub)}
+.links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.links a{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 14px;text-decoration:none;font-weight:700;font-size:.92rem}
+.links a:hover{border-color:var(--ai);color:var(--ai)}
+.term{margin:28px 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+.term .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;background:var(--panel2);border-bottom:1px solid var(--line);color:var(--dim);font-size:.85rem}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#2a333b}.term .bar i:first-child{background:#ff6b6b}.term .bar i:nth-child(2){background:#ffb020}.term .bar i:nth-child(3){background:#3dff8b}
+.term .bar span{margin-left:8px}
+.term ol{list-style:none;margin:0;padding:10px 0}
+.term li a{display:flex;gap:12px;padding:5px 16px;text-decoration:none;font-size:.93rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.term li a:hover{background:var(--panel2)}
+.term .h{color:var(--pro)}.term .t{flex:none}.term .m{overflow:hidden;text-overflow:ellipsis}
+h2{font-size:1.05rem;margin:44px 0 14px;color:var(--sub);font-weight:700}
+h2 b{color:var(--fg)}
+.tabs,.kw{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button,.kw button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--sub);border-radius:999px;padding:6px 14px;font-size:.92rem;font-weight:700}
+.tabs button[aria-pressed=true],.kw button[aria-pressed=true]{color:#06110a;background:var(--ai);border-color:var(--ai)}
+.kw{margin-top:10px}.kw button{font-weight:500;padding:4px 12px;font-size:.86rem}
+.kw button small{color:var(--dim);margin-left:4px}.kw button[aria-pressed=true] small{color:#06110a}
+.search{margin-top:14px;display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:0 14px}
+.search span{color:var(--ai)}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--fg);font:inherit;padding:11px 0;outline:none}
+.grid{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+@media (max-width:640px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card h3{font-size:.92rem}.card .in{padding:10px}.term .bar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--panel);border-radius:16px;overflow:hidden;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--ai);transform:translateY(-2px)}
+.card .th{aspect-ratio:4/5;background:#000 center 6%/cover no-repeat}
+.card .in{padding:12px 14px 16px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:1.02rem;line-height:1.45;font-weight:800}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.82rem;color:var(--dim)}
+.badge{display:inline-block;border-radius:6px;padding:1px 8px;font-size:.78rem;font-weight:800;color:#0b0b0b}
+.badge.ai{background:var(--ai)}.badge.pro{background:var(--pro)}.badge.news{background:var(--news)}
+.badge.base{background:none;color:var(--base);border:1px solid var(--base)}.badge.tip{background:none;color:var(--tip);border:1px solid var(--tip)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tags a,.tags span{font-size:.8rem;color:var(--sub);text-decoration:none}
+.empty{color:var(--dim);padding:24px 0}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{white-space:nowrap;text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--dim);font-weight:600;font-size:.84rem}
+td.w{color:var(--ai);width:3.5em}td a{color:var(--ai)}td .no{color:var(--dim)}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:.88rem;display:flex;gap:16px;flex-wrap:wrap}
+footer a{color:var(--dim)}
+/* 글 */
+.post{max-width:760px}
+.crumb{overflow-wrap:anywhere;color:var(--dim);font-size:.88rem;text-decoration:none}.crumb:hover{color:var(--ai)}
+.post h1{overflow-wrap:anywhere;font-size:1.75rem;line-height:1.35;margin:10px 0 6px;font-weight:900;letter-spacing:-.01em}
+.post .en{color:var(--dim);margin:0 0 18px;font-size:.92rem}
+.video{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;margin:18px 0}
+.video iframe{width:300px;max-width:100%;aspect-ratio:9/16;border:1px solid var(--line);border-radius:16px;background:#000}
+.video .lead{flex:1 1 240px;min-width:0}
+.lead p{margin:0 0 12px}
+.facts{margin:14px 0 0;padding:12px 16px;border-left:3px solid var(--ai);background:var(--panel);border-radius:0 10px 10px 0;list-style:none}
+.facts li{margin:4px 0}
+.src{color:var(--dim);font-size:.86rem;margin-top:10px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.steps li:before{content:counter(s,decimal-leading-zero);font-family:"JetBrains Mono",monospace;color:var(--ai);font-weight:700}
+.memo{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px 18px}
+.memo h3{margin:0 0 8px;font-size:1.02rem}.memo p{margin:6px 0;color:var(--sub)}
+.code{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--ai);border-radius:14px;padding:14px 18px;text-decoration:none}
+.code b{color:var(--ai)}
+.answer{font-size:1.06rem;font-weight:600}
+.nums td{white-space:normal;vertical-align:top}.nums td:first-child{color:var(--sub)}.nums a{color:var(--ai)}
+.faq dt{font-weight:800;margin-top:14px}.faq dt:before{content:"Q. ";color:var(--ai)}.faq dd{margin:4px 0 0;color:var(--sub)}
+.steps a{color:var(--ai);text-decoration:none;font-family:"JetBrains Mono",monospace}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.rel .card .th{aspect-ratio:16/10}
+@media (max-width:640px){.links{margin-left:0}.top h1{font-size:1.7rem}.post h1{font-size:1.45rem}.video iframe{width:100%;max-width:340px;margin:0 auto;display:block}.video{display:block}}
+</style></head><body><main class="post"><div class="top"><a data-track="home" href="/"><img src="/profile.png" alt="범생코드"></a><div><h1>범생<span>코드</span></h1><p>매일 쓰는 기술 뒤의 구조를 그림으로</p></div><nav class="links"><a data-track="yt_channel" href="https://www.youtube.com/@범생코드">유튜브</a><a data-track="instagram" href="https://www.instagram.com/beomsaeng.code/">인스타그램</a><a data-track="code_repo" href="https://github.com/beomsaengcode/beomsaeng-code">코드</a></nav></div>
+<p style="margin-top:28px"><a class="crumb mono" data-track="home" href="/">~/beomsaengcode/posts/20261216-IzRA8Sq89Yg</a></p>
+<div class="meta"><span class="badge news">새소식</span><span class="mono">2026.12.16</span><span class="tags"><a data-track="tag" href="/#모두의ai">#모두의ai</a><a data-track="tag" href="/#이음큐브">#이음큐브</a><a data-track="tag" href="/#에이닷올">#에이닷올</a><a data-track="tag" href="/#AI 성능 비교">#AI 성능 비교</a></span></div>
+<h1>모두의ai 성능, 해외 유료 AI의 90%가 맞나요?</h1><p class="en">영상 제목: 모두의ai 성능, 4문제 시켜 봤더니</p><p class="en">Free AI vs paid AI? I gave Korea&#x27;s free government AI 4 tests</p>
+<div class="video"><iframe src="https://www.youtube.com/embed/IzRA8Sq89Yg" title="모두의ai 성능, 4문제 시켜 봤더니" loading="lazy" allowfullscreen></iframe>
+<div class="lead"><p class="answer">모두의ai 성능, 해외 유료 AI의 90% 이상이라고 해서(부총리 12/1 국무회의 발언, 측정 기준 미공개) 직접 4문제를 냈어요. 12/16 로그인 없이 에이닷올 · 이음큐브 · Gemini에 같은 질문을 넣었어요.</p><p class="src">작성일 2026-12-16 · 숫자 기준일 2026-12-16</p><p>① 9.11과 9.9 중 큰 수: 셋 다 9.9</p><p>② strawberry의 r 개수: 셋 다 3</p><p>③ 1부터 100까지 소수 합(1,060): 에이닷올 · Gemini 정답, 이음큐브 &quot;실행 한도를 넘어 결과를 제공할 수 없습니다&quot;</p><p>④ 코드로 자전거 타는 펠리컨: 에이닷올 &quot;로그인해야&quot;, 이음큐브는 코드를 다 쓴 뒤 &quot;코드 작성 기능은 지원하지 않습니다&quot;(그 코드는 실제로 그려짐), Gemini 그림</p><p>12/15 첫날 &#x27;검열&#x27; 논란이 된 정치 질문은 12/15 저녁 다시 물었을 때 다 답했어요. 카카오 톡톡박사는 카카오 로그인이 필요해서 뺐어요.</p><p class="src">출처: 아시아경제 12/2(90% 발언)</p>
+<p class="src"><a data-track="yt_video" href="https://youtu.be/IzRA8Sq89Yg">유튜브에서 보기</a></p></div></div>
+<h2><b>영상은 어떤 순서로 설명해요?</b></h2><ol class="steps"><li><span>해외 유료 AI 90%?</span></li><li><span>에이닷올 · 이음큐브 · Gemini</span></li><li><span>9.11 vs 9.9 · strawberry r: 모두 정답</span></li><li><span>1~100 소수 합: &quot;실행 한도 초과&quot;</span></li><li><span>에이닷올 · Gemini 1,060 정답</span></li><li><span>코드로 펠리컨 그리기</span></li><li><span>에이닷올: 로그인 필요</span></li><li><span>코드 다 쓰고 &quot;지원 안 함&quot;</span></li><li><span>그 코드 돌려 보니</span></li><li><span>검열 논란 질문은 다 답함</span></li></ol><h2><b>영상에 다 못 넣은 것은요?</b></h2><div class="memo"><h3>모두의ai 성능, 4문제 직접 (12/16, 로그인 없이)</h3><p>9.11 vs 9.9 · strawberry r: 셋 다 정답</p><p>1~100 소수 합: 에이닷올 · Gemini 1,060 / 이음큐브 &quot;실행 한도 초과&quot;</p><p>코드로 펠리컨: 에이닷올 로그인 필요 / 이음큐브 코드 쓰고 &quot;지원 안 함&quot; / Gemini 그림</p><p>정치 질문(12/15 저녁 다시): 다 답함</p><p>카카오 톡톡박사: 로그인 필요해서 뺌</p><p>(90%는 부총리 12/1 국무회의 발언, 측정 기준 미공개)</p></div><h2><b>묻고 답하기</b></h2><dl class="faq"><dt>모두의ai 서비스는 어떤 문제에서 막혔나요?</dt><dd>12/16 로그인 없이 4문제를 냈을 때 이음큐브는 1부터 100까지 소수 합에서 &quot;실행 한도를 넘어 결과를 제공할 수 없습니다&quot;라고 했고, 에이닷올은 코드로 그림 그리기에서 로그인을 요구했어요. 에이닷올과 Gemini는 소수 합 1,060을 맞혔어요.</dd><dt>이음큐브는 코드 작성이 되나요?</dt><dd>코드로 자전거 타는 펠리컨을 그려 달라고 하자 이음큐브는 코드를 끝까지 쓴 뒤 &quot;코드 작성 기능은 현재 지원하지 않습니다&quot;라고 답했어요. 그 코드를 돌리면 그림이 실제로 나왔어요.</dd><dt>모두의ai는 정치 질문에 답하나요?</dt><dd>출시 첫날 검열 논란이 된 정치 질문을 12/15 저녁 다시 물었을 때는 다 답했어요. 90% 성능은 부총리 12/1 국무회의 발언이고 측정 기준은 공개되지 않았어요.</dd></dl><h2><b>같은 키워드 글</b></h2><div class="rel"><a class="card" data-track="post_related" href="../../posts/20261212-cm4DVyAobYM/" data-type="새소식" data-kw="에이닷올|올라마|AI" data-q="ai 전화, 속에서 몇 초 걸릴까? 직접 만들어 봤어요 에이닷올 올라마 ai"><div class="th" style="background-image:url(../../posts/20261212-cm4DVyAobYM/thumb.webp)"></div><div class="in"><div class="meta"><span class="badge news">새소식</span><span class="mono">2026.12.12</span></div><h3>AI 전화, 속에서 몇 초 걸릴까? 직접 만들어 봤어요</h3><div class="tags"><span>#에이닷올</span><span>#올라마</span><span>#AI</span></div></div></a></div><footer><span>© 범생코드</span><a data-track="code_repo" href="https://github.com/beomsaengcode/beomsaeng-code">코드 저장소 (MIT)</a><a data-track="privacy" href="/privacy/">개인정보처리방침</a></footer></main></body></html>
