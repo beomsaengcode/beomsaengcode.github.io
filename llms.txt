@@ -7,6 +7,7 @@
 
 ## 글
 
+- [n8n 자동화를 AI 에이전트로 바꾸면 비용이 얼마나 드나요?](https://beomsaengcode.github.io/posts/20261216-cNw_YDfwjU0/): 2026-12-16 · 롱폼 · n8n 자동화는 끝났을까요? 같은 자동화 2,944개를 AI 에이전트로 돌리면 평균 2.1배가 더 든다는 계산이 나왔어요. n8n은 오히려 커졌고(2025년 10월 기업가치 25억 달러, GitHub 별 21만 3천 개), 9월에는 흐름 안에 에이전트
 - [AI 커닝은 답안지 분석으로 잡을 수 있나요?](https://beomsaengcode.github.io/posts/20261215-vf4IQ-ImBoU/): 2026-12-15 · 새소식 · AI 커닝, 답안지만 보고 잡을 수 있을까요? 정직한 1,000명과 AI 부정행위 50명을 섞어 40문제 시험을 20번 돌려 봤어요.
 - [무료 AI는 3년 동안 얼마나 좋아졌나요?](https://beomsaengcode.github.io/posts/20261214-LyKVVaBicpk/): 2026-12-14 · 롱폼 · AI 발전속도를 같은 노트북, 같은 문제로 재 봤어요. 3년 전 무료 AI는 계산 문제 10개 중 1개를 맞혔고, 지금 무료 AI는 10개를 다 맞혀요. 2023년 7월부터 올해까지 해마다 나온 무료 AI 여섯 개(Llama 2 · Mistral · 
 - [GPT-6.3 Astra 24시간 지속 추론, 켜면 더 잘하나요?](https://beomsaengcode.github.io/posts/20261213-YF7TUdkYxTk/): 2026-12-13 · 새소식 · OpenAI가 2026년 12월 11일 GPT-6.3 Astra를 냈어요. 한 문제에 최대 24시간을 주는 하루 모드(지속 추론)가 생겼고, 오픈AI 수학 연구 문제는 67.3%에서 78.5%로 올랐지만 Artificial Analysis 종합 점수는
