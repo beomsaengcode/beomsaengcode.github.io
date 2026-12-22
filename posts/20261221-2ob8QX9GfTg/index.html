@@ -1,0 +1,116 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><!--bs-measure--><script>(function(){try{var q=new URLSearchParams(location.search).get('kv_off');if(q==='1')localStorage.setItem('kv_off','1');if(q==='0')localStorage.removeItem('kv_off');window.bsOff=localStorage.getItem('kv_off')==='1'}catch(e){}})()</script><script>if(!window.bsOff){(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-4T5LH9291H';document.head.appendChild(s)})();window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-4T5LH9291H',{"send_page_view": false, "site": "it"});window.bsSend=function(e,p,done){p.transport_type='beacon';p.event_callback=done||function(){};p.event_timeout=800;gtag('event',e,p)}}</script><script>(function(){if(window.bsOff)return;
+var AI=['chatgpt.com','chat.openai.com','openai.com','perplexity.ai','gemini.google.com','copilot.microsoft.com','claude.ai',
+'wrtn.ai','clova-x.naver.com','cue.search.naver.com','grok.com','x.ai','chat.deepseek.com','you.com','phind.com','genspark.ai',
+'felo.ai','kagi.com','meta.ai','chat.mistral.ai'],AIN=['chatgpt','perplexity','gemini','copilot','claude'],
+EXTRA={yt_video:'video_click',yt_chapter:'video_click',code_repo:'code_click',code_post:'code_click',code_week:'code_click'};
+function hostOf(u){try{return new URL(u).hostname.toLowerCase().replace(/^www\./,'')}catch(e){return ''}}
+function aiOf(s){for(var i=0;i<AI.length;i++){var a=AI[i];if(s===a||s.slice(-a.length-1)==='.'+a)return a}return AIN.indexOf(s)>=0?s:''}
+function group(s){if(!s)return 'direct';if(aiOf(s))return 'ai';
+if(/(^|\.)(youtube\.com|youtu\.be)$/.test(s)||s==='youtube')return 'youtube';
+if(/(^|\.)(google|yahoo)\.[a-z.]+$/.test(s)||/(^|\.)(naver\.com|daum\.net|bing\.com|zum\.com|duckduckgo\.com)$/.test(s)
+||/^(google|naver|daum|bing|zum|duckduckgo|yahoo)$/.test(s))return 'search';
+return 'other'}
+var own=location.hostname.toLowerCase().replace(/^www\./,''),ref=hostOf(document.referrer),utm='',g=null,ai='',landing=true;
+try{utm=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase().replace(/^www\./,'')}catch(e){}
+if(!utm&&ref&&ref===own){landing=false;try{g=sessionStorage.getItem('bs_src');ai=sessionStorage.getItem('bs_ai')||''}catch(e){}g=g||'direct'}
+else{g=group(utm||ref);ai=g==='ai'?aiOf(utm||ref):'';try{sessionStorage.setItem('bs_src',g);sessionStorage.setItem('bs_ai',ai)}catch(e){}}
+window.bsSource=g;window.bsAi=ai;
+function base(){var p={source_group:g};if(ai)p.ai_source=ai;return p}
+function on(){return typeof window.bsSend==='function'}
+function send(e,p,done){if(on()){try{window.bsSend(e,p,done);return}catch(x){}}if(done)done()}
+var pv=base();if(window.bsNotFound)pv.not_found=1;send('page_view',pv);
+if(landing)send('site_visit',base());
+document.addEventListener('click',function(ev){var t=ev.target,el=t&&t.closest?t.closest('[data-track]'):null;if(!el)return;
+var n=el.getAttribute('data-track'),x=EXTRA[n];
+function p(){var o=base();o.track_name=n;o.link_url=el.href||el.getAttribute('data-t')||el.getAttribute('data-k')||'';return o}
+var leave=on()&&el.href&&!ev.defaultPrevented&&ev.button===0&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)&&(!el.target||el.target==='_self')&&!el.hasAttribute('download');
+if(x)send(x,p());
+if(!leave){send('site_click',p());return}
+ev.preventDefault();var u=el.href,gone=false;function go(){if(!gone){gone=true;location.href=u}}
+setTimeout(go,900);send('site_click',p(),go)},true)})()</script><!--/bs-measure--><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 해킹으로 은행 계정이 뚫릴 수 있나요? · 범생코드</title><meta name="description" content="AI 해킹 이야기가 은행까지 왔어요. 2026년 10월 1~2일, 같은 공격에 금융회사 7곳에서 약 6만 8천 건이 새어 나갔고, 우리은행과 NH농협은 막았어요. 공격 서버에서는 AI 자율 침투 도구의 흔적이 나왔다고 보도됐어요. 실제로 얼마나 썼는지는 아직 조사 중이"><link rel="canonical" href="https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/"><meta property="og:title" content="AI 해킹으로 은행 계정이 뚫릴 수 있나요? · 범생코드"><meta property="og:description" content="AI 해킹 이야기가 은행까지 왔어요. 2026년 10월 1~2일, 같은 공격에 금융회사 7곳에서 약 6만 8천 건이 새어 나갔고, 우리은행과 NH농협은 막았어요. 공격 서버에서는 AI 자율 침투 도구의 흔적이 나왔다고 보도됐어요. 실제로 얼마나 썼는지는 아직 조사 중이"><meta property="og:url" content="https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/"><meta property="og:site_name" content="범생코드"><meta property="og:type" content="article"><meta property="og:image" content="https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/thumb.webp"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/#article", "headline": "AI 해킹으로 은행 계정이 뚫릴 수 있나요?", "description": "AI 해킹 이야기가 은행까지 왔어요. 2026년 10월 1~2일, 같은 공격에 금융회사 7곳에서 약 6만 8천 건이 새어 나갔고, 우리은행과 NH농협은 막았어요. 공격 서버에서는 AI 자율 침투 도구의 흔적이 나왔다고 보도됐어요. 실제로 얼마나 썼는지는 아직 조사 중이에요.", "inLanguage": "ko", "datePublished": "2026-12-21T10:00:00+09:00", "dateModified": "2026-12-21T10:00:00+09:00", "image": "https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/thumb.webp", "mainEntityOfPage": "https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/", "keywords": "ai 해킹, ai 해킹 은행, ai 해킹 보안", "author": {"@type": "Organization", "@id": "https://beomsaengcode.github.io/#org", "name": "범생코드", "url": "https://beomsaengcode.github.io/", "logo": "https://beomsaengcode.github.io/profile.png", "sameAs": ["https://www.youtube.com/@범생코드", "https://www.instagram.com/beomsaeng.code/", "https://github.com/beomsaengcode"]}, "publisher": {"@id": "https://beomsaengcode.github.io/#org"}, "video": {"@id": "https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/#video"}}, {"@type": "VideoObject", "@id": "https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/#video", "name": "AI 해킹, 금융회사 7곳은 뚫렸고 은행 2곳은 막았어요", "description": "AI 해킹 이야기가 은행까지 왔어요. 2026년 10월 1~2일, 같은 공격에 금융회사 7곳에서 약 6만 8천 건이 새어 나갔고, 우리은행과 NH농협은 막았어요. 공격 서버에서는 AI 자율 침투 도구의 흔적이 나왔다고 보도됐어요. 실제로 얼마나 썼는지는 아직 조사 중이", "thumbnailUrl": "https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/thumb.webp", "uploadDate": "2026-12-21T10:00:00+09:00", "embedUrl": "https://www.youtube.com/embed/2ob8QX9GfTg", "url": "https://www.youtube.com/watch?v=2ob8QX9GfTg", "inLanguage": "ko"}, {"@type": "FAQPage", "@id": "https://beomsaengcode.github.io/posts/20261221-2ob8QX9GfTg/#faq", "mainEntity": [{"@type": "Question", "name": "2026년 10월 금융회사 공격에서 무슨 일이 있었나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 10월 1~2일 같은 공격에 금융회사 7곳에서 약 6만 8천 건이 새어 나갔고 우리은행과 NH농협은 막았어요. 다른 곳에서 털린 아이디 · 비밀번호를 그대로 넣어 본 공격이었어요."}}, {"@type": "Question", "name": "막은 두 곳은 무엇이 달랐나요?", "acceptedAnswer": {"@type": "Answer", "text": "비밀번호가 맞아도 본인인증을 한 번 더 둔 곳이었어요."}}, {"@type": "Question", "name": "개인은 무엇을 해 두나요?", "acceptedAnswer": {"@type": "Answer", "text": "같은 비밀번호 안 쓰기와 2단계 인증, 여신거래 안심차단 · 비대면 계좌개설 차단 신청, 내계좌 한눈에서 모르는 계좌 확인, 가족 암호 단어 정하기, AI 도구 모든 권한 허용 끄기예요."}}]}]}</script><link rel="icon" href="/profile.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><style>
+:root{--bg:#07090b;--panel:#0d1216;--panel2:#11181d;--line:#1f282f;--fg:#e8edf2;--sub:#a3adb9;--dim:#6b7684;
+--ai:#3dff8b;--pro:#ffb020;--news:#ff6b6b;--base:#e8edf2;--tip:#3dff8b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Pretendard,"Malgun Gothic",sans-serif;
+background-image:radial-gradient(rgba(61,255,139,.05) 1.5px,transparent 1.5px);background-size:28px 28px}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",Consolas,monospace}
+main{min-width:0;overflow-x:hidden;max-width:1040px;margin:0 auto;padding:32px 16px 72px}
+.top{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.top img{width:84px;height:84px;border-radius:20px;border:3px solid var(--ai)}
+.top h1{margin:0;font-size:2rem;font-weight:900;letter-spacing:-.02em}.top h1 span{color:var(--ai)}
+.top p{margin:2px 0 0;color:var(--sub)}
+.links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.links a{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 14px;text-decoration:none;font-weight:700;font-size:.92rem}
+.links a:hover{border-color:var(--ai);color:var(--ai)}
+.term{margin:28px 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+.term .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;background:var(--panel2);border-bottom:1px solid var(--line);color:var(--dim);font-size:.85rem}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#2a333b}.term .bar i:first-child{background:#ff6b6b}.term .bar i:nth-child(2){background:#ffb020}.term .bar i:nth-child(3){background:#3dff8b}
+.term .bar span{margin-left:8px}
+.term ol{list-style:none;margin:0;padding:10px 0}
+.term li a{display:flex;gap:12px;padding:5px 16px;text-decoration:none;font-size:.93rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.term li a:hover{background:var(--panel2)}
+.term .h{color:var(--pro)}.term .t{flex:none}.term .m{overflow:hidden;text-overflow:ellipsis}
+h2{font-size:1.05rem;margin:44px 0 14px;color:var(--sub);font-weight:700}
+h2 b{color:var(--fg)}
+.tabs,.kw{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button,.kw button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--sub);border-radius:999px;padding:6px 14px;font-size:.92rem;font-weight:700}
+.tabs button[aria-pressed=true],.kw button[aria-pressed=true]{color:#06110a;background:var(--ai);border-color:var(--ai)}
+.kw{margin-top:10px}.kw button{font-weight:500;padding:4px 12px;font-size:.86rem}
+.kw button small{color:var(--dim);margin-left:4px}.kw button[aria-pressed=true] small{color:#06110a}
+.search{margin-top:14px;display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:0 14px}
+.search span{color:var(--ai)}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--fg);font:inherit;padding:11px 0;outline:none}
+.grid{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+@media (max-width:640px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card h3{font-size:.92rem}.card .in{padding:10px}.term .bar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--panel);border-radius:16px;overflow:hidden;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--ai);transform:translateY(-2px)}
+.card .th{aspect-ratio:4/5;background:#000 center 6%/cover no-repeat}
+.card .in{padding:12px 14px 16px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:1.02rem;line-height:1.45;font-weight:800}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.82rem;color:var(--dim)}
+.badge{display:inline-block;border-radius:6px;padding:1px 8px;font-size:.78rem;font-weight:800;color:#0b0b0b}
+.badge.ai{background:var(--ai)}.badge.pro{background:var(--pro)}.badge.news{background:var(--news)}
+.badge.base{background:none;color:var(--base);border:1px solid var(--base)}.badge.tip{background:none;color:var(--tip);border:1px solid var(--tip)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tags a,.tags span{font-size:.8rem;color:var(--sub);text-decoration:none}
+.empty{color:var(--dim);padding:24px 0}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{white-space:nowrap;text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--dim);font-weight:600;font-size:.84rem}
+td.w{color:var(--ai);width:3.5em}td a{color:var(--ai)}td .no{color:var(--dim)}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:.88rem;display:flex;gap:16px;flex-wrap:wrap}
+footer a{color:var(--dim)}
+/* 글 */
+.post{max-width:760px}
+.crumb{overflow-wrap:anywhere;color:var(--dim);font-size:.88rem;text-decoration:none}.crumb:hover{color:var(--ai)}
+.post h1{overflow-wrap:anywhere;font-size:1.75rem;line-height:1.35;margin:10px 0 6px;font-weight:900;letter-spacing:-.01em}
+.post .en{color:var(--dim);margin:0 0 18px;font-size:.92rem}
+.video{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap;margin:18px 0}
+.video iframe{width:300px;max-width:100%;aspect-ratio:9/16;border:1px solid var(--line);border-radius:16px;background:#000}
+.video .lead{flex:1 1 240px;min-width:0}
+.lead p{margin:0 0 12px}
+.facts{margin:14px 0 0;padding:12px 16px;border-left:3px solid var(--ai);background:var(--panel);border-radius:0 10px 10px 0;list-style:none}
+.facts li{margin:4px 0}
+.src{color:var(--dim);font-size:.86rem;margin-top:10px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.steps li:before{content:counter(s,decimal-leading-zero);font-family:"JetBrains Mono",monospace;color:var(--ai);font-weight:700}
+.memo{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px 18px}
+.memo h3{margin:0 0 8px;font-size:1.02rem}.memo p{margin:6px 0;color:var(--sub)}
+.code{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--ai);border-radius:14px;padding:14px 18px;text-decoration:none}
+.code b{color:var(--ai)}
+.answer{font-size:1.06rem;font-weight:600}
+.nums td{white-space:normal;vertical-align:top}.nums td:first-child{color:var(--sub)}.nums a{color:var(--ai)}
+.faq dt{font-weight:800;margin-top:14px}.faq dt:before{content:"Q. ";color:var(--ai)}.faq dd{margin:4px 0 0;color:var(--sub)}
+.steps a{color:var(--ai);text-decoration:none;font-family:"JetBrains Mono",monospace}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.rel .card .th{aspect-ratio:16/10}
+@media (max-width:640px){.links{margin-left:0}.top h1{font-size:1.7rem}.post h1{font-size:1.45rem}.video iframe{width:100%;max-width:340px;margin:0 auto;display:block}.video{display:block}}
+</style></head><body><main class="post"><div class="top"><a data-track="home" href="/"><img src="/profile.png" alt="범생코드"></a><div><h1>범생<span>코드</span></h1><p>매일 쓰는 기술 뒤의 구조를 그림으로</p></div><nav class="links"><a data-track="yt_channel" href="https://www.youtube.com/@범생코드">유튜브</a><a data-track="instagram" href="https://www.instagram.com/beomsaeng.code/">인스타그램</a><a data-track="code_repo" href="https://github.com/beomsaengcode/beomsaeng-code">코드</a></nav></div>
+<p style="margin-top:28px"><a class="crumb mono" data-track="home" href="/">~/beomsaengcode/posts/20261221-2ob8QX9GfTg</a></p>
+<div class="meta"><span class="badge ai">롱폼</span><span class="mono">2026.12.21</span><span class="tags"><a data-track="tag" href="/#ai 해킹">#ai 해킹</a><a data-track="tag" href="/#ai 해킹 은행">#ai 해킹 은행</a><a data-track="tag" href="/#ai 해킹 보안">#ai 해킹 보안</a></span></div>
+<h1>AI 해킹으로 은행 계정이 뚫릴 수 있나요?</h1><p class="en">영상 제목: AI 해킹, 금융회사 7곳은 뚫렸고 은행 2곳은 막았어요</p><p class="en">AI cyber attacks: 7 Korean financial firms breached, 2 banks stopped it</p>
+<div class="video"><iframe src="https://www.youtube.com/embed/2ob8QX9GfTg" title="AI 해킹, 금융회사 7곳은 뚫렸고 은행 2곳은 막았어요" loading="lazy" allowfullscreen></iframe>
+<div class="lead"><p class="answer">AI 해킹 이야기가 은행까지 왔어요. 2026년 10월 1~2일, 같은 공격에 금융회사 7곳에서 약 6만 8천 건이 새어 나갔고, 우리은행과 NH농협은 막았어요. 공격 서버에서는 AI 자율 침투 도구의 흔적이 나왔다고 보도됐어요. 실제로 얼마나 썼는지는 아직 조사 중이에요.</p><p class="src">작성일 2026-12-21 · 숫자 기준일 2026-12-07</p><p>오늘 저녁 3분이면 되는 다섯 가지</p><p>1. 같은 비밀번호 안 쓰기 + 주거래 은행 · 메일 2단계 인증</p><p>2. 여신거래 안심차단 · 비대면 계좌개설 차단 신청</p><p>3. 내계좌 한눈에서 모르는 계좌 · 대출 확인</p><p>4. 가족 암호 단어 정하기, 이상한 전화는 끊고 아는 번호로 다시 걸기</p><p>5. AI 도구 모든 권한 허용 끄기, 연결 도구 · 확장은 공식 배포처만</p><p>한계: 은행 사고에 AI를 실제로 얼마나 썼는지는 12/7까지 공식 결과가 없어요. 결과가 나오면 다시 알려 드릴게요. 공격 방법은 종류만 다루고 실제 방법은 보여 주지 않아요.</p><p>다음 수요일: AI 코딩테스트 10문제, 직접 풀려 봤어요</p>
+<p class="src"><a data-track="yt_video" href="https://youtu.be/2ob8QX9GfTg">유튜브에서 보기</a></p></div></div>
+<h2><b>숫자로 보면 얼마예요?</b></h2><div class="wrap"><table class="nums"><thead><tr><th>항목</th><th>값</th><th>기준일</th><th>출처</th></tr></thead><tbody><tr><td>방법</td><td>다른 곳에서 털린 아이디 · 비밀번호를 그대로 넣어 본 공격, 12개 나라 주소를 바꿔 가며</td><td class="mono">2026-12-07</td><td>표 아래 출처</td></tr><tr><td>막은 두 곳</td><td>비밀번호가 맞아도 본인인증을 한 번 더 둔 곳</td><td class="mono">2026-12-07</td><td><a data-track="source" href="https://weekly.khan.co.kr/article/202610120600021">weekly.khan.co.kr/article/202610120600021</a> (2026-10-12), <a data-track="source" href="https://mt.co.kr">mt.co.kr</a> (2026-10-04)</td></tr><tr><td>공개된 구멍이 실제 공격에 쓰이기까지</td><td>2018년 63일 → 2024년 -1일 → 2025년 -7일(추정)</td><td class="mono">2026-12-07</td><td>표 아래 출처</td></tr><tr><td></td><td>AI가 쓴 피싱 메일 클릭률 54%, 사람 전문가와 같음(일반 피싱 12%)</td><td class="mono">2026-12-07</td><td>표 아래 출처</td></tr><tr><td>막는 쪽 AI</td><td>심어 둔 구멍 86%를 찾음, 그런데 알린 1,596개 중 고친 건 97개</td><td class="mono">2026-12-07</td><td>표 아래 출처</td></tr></tbody></table></div><p class="src">출처 · 금융회사 7곳 · 6만 8천 건 · 12개국 · 막은 두 곳: <a data-track="source" href="https://weekly.khan.co.kr/article/202610120600021">weekly.khan.co.kr/article/202610120600021</a> (2026-10-12), <a data-track="source" href="https://mt.co.kr">mt.co.kr</a> (2026-10-04)<br>AI 도구 흔적: <a data-track="source" href="https://ddaily.co.kr">ddaily.co.kr</a> (2026-10-02), <a data-track="source" href="https://heraldk.com">heraldk.com</a> (2026-10-02)<br>신한 약 2만 5천 건: <a data-track="source" href="https://nocutnews.co.kr/news/6586151">nocutnews.co.kr/news/6586151</a><br>금융보안원 AI 에이전트 공격 하루: <a data-track="source" href="https://seoul.co.kr">seoul.co.kr</a> (2026-10-11)<br>금융위 37개사 · 580개사 점검: <a data-track="source" href="https://korea.kr">korea.kr</a> 정책브리핑 (2026-11-05)<br>공개 → 악용 기간 · 22초: <a data-track="source" href="https://helpnetsecurity.com/2026/03/24/mandiant-m-trends-2026">helpnetsecurity.com/2026/03/24/mandiant-m-trends-2026</a> (요약 기사 기준)<br>Claude Code 악용 사건: <a data-track="source" href="https://anthropic.com/news/disrupting-AI-espionage">anthropic.com/news/disrupting-AI-espionage</a> (2025-11-13, 회사 자체 발표)<br>AI 피싱 54%: <a data-track="source" href="https://arxiv.org/abs/2412.00586">arxiv.org/abs/2412.00586</a><br>Arup 딥페이크 2억 홍콩달러: <a data-track="source" href="https://fortune.com">fortune.com</a> (2024-05-17)<br>보이스피싱 1조 2,578억 원: <a data-track="source" href="https://inews24.com/view/2008688">inews24.com/view/2008688</a><br>EchoLeak: <a data-track="source" href="https://thehackernews.com">thehackernews.com</a> (2025-06) · Nx 2,180개 계정: <a data-track="source" href="https://bleepingcomputer.com">bleepingcomputer.com</a> (2025-08)<br>DARPA AIxCC 86% · 45분: darpa.mil/news/2025/aixcc-results<br>1,596개 중 97개: Cloud Security Alliance 연구노트 (2026-06-08)<br>안심차단 255만 명 · 계좌개설 차단 204만 명: <a data-track="source" href="https://fsc.go.kr">fsc.go.kr</a> 보도자료 (2025-05)<br>가족 암호 단어: <a data-track="source" href="https://ic3.gov/PSA/2024/PSA241203">ic3.gov/PSA/2024/PSA241203</a> (FBI, 2024-12-03)</p><h2><b>영상은 어떤 순서로 설명해요?</b></h2><ol class="steps"><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=0">0:00</a> 금융회사 7곳은 뚫리고 은행 2곳은 막음</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=37">0:37</a> 털린 비밀번호로 7곳에서 6만 8천 건 유출</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=109">1:49</a> 공격 서버에서 나온 AI 해킹 도구 흔적</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=196">3:16</a> 우리은행과 NH농협은 본인인증 한 번 더로 막음</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=275">4:35</a> 공격까지 걸린 날, 63일에서 -7일로</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=331">5:31</a> Claude Code를 속여 약 30곳 침투 시도</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=371">6:11</a> AI 피싱 메일 클릭 54%, 전문가와 같음</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=419">6:59</a> 가짜 화상회의로 2억 홍콩달러 송금</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=487">8:07</a> 개발자 AI 도구로 GitHub 계정 2,180개 털림</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=543">9:03</a> DARPA 대회 AI가 구멍 63개 중 54개 찾음</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=588">9:48</a> 알린 구멍 1,596개 중 고쳐진 건 97개</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=632">10:32</a> 금융위, 금융회사 약 580곳 시스템 점검</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=678">11:18</a> 비밀번호 바꾸기부터 가족 암호 단어까지 다섯 가지</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=757">12:37</a> 회사는 목록에 없는 시스템부터 찾기</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=814">13:34</a> 막은 두 은행의 답은 AI가 아닌 기본기</span></li><li><span><a data-track="yt_chapter" href="https://youtu.be/2ob8QX9GfTg?t=849">14:09</a> 숫자 출처 안내와 다섯 가지 다시 보기</span></li></ol><h2><b>영상에 다 못 넣은 것은요?</b></h2><div class="memo"><h3>오늘 저녁 3분이면 되는 다섯 가지 (저장용)</h3><p>1. 같은 비밀번호 안 쓰기 + 2단계 인증</p><p>2. 여신거래 안심차단 · 비대면 계좌개설 차단</p><p>3. 내계좌 한눈에서 모르는 계좌 확인</p><p>4. 가족 암호 단어, 이상한 전화는 끊고 다시 걸기</p><p>5. AI 도구 모든 권한 허용 끄기</p><p>여러분은 몇 개나 해 두셨나요?</p></div><h2><b>묻고 답하기</b></h2><dl class="faq"><dt>2026년 10월 금융회사 공격에서 무슨 일이 있었나요?</dt><dd>2026년 10월 1~2일 같은 공격에 금융회사 7곳에서 약 6만 8천 건이 새어 나갔고 우리은행과 NH농협은 막았어요. 다른 곳에서 털린 아이디 · 비밀번호를 그대로 넣어 본 공격이었어요.</dd><dt>막은 두 곳은 무엇이 달랐나요?</dt><dd>비밀번호가 맞아도 본인인증을 한 번 더 둔 곳이었어요.</dd><dt>개인은 무엇을 해 두나요?</dt><dd>같은 비밀번호 안 쓰기와 2단계 인증, 여신거래 안심차단 · 비대면 계좌개설 차단 신청, 내계좌 한눈에서 모르는 계좌 확인, 가족 암호 단어 정하기, AI 도구 모든 권한 허용 끄기예요.</dd></dl><h2><b>같은 키워드 글</b></h2><div class="rel"><a class="card" data-track="post_related" href="../../posts/20261219-9VU0pzFySbE/" data-type="새소식" data-kw="ai 해킹|GPT-6 사이버|동적 위어드 머신 프로그래밍|NGINX" data-q="gpt-6 사이버 해킹, 동적 위어드 머신 프로그래밍이 뭐길래 ai 해킹 gpt-6 사이버 동적 위어드 머신 프로그래밍 nginx"><div class="th" style="background-image:url(../../posts/20261219-9VU0pzFySbE/thumb.webp)"></div><div class="in"><div class="meta"><span class="badge news">새소식</span><span class="mono">2026.12.19</span></div><h3>GPT-6 사이버 해킹, 동적 위어드 머신 프로그래밍이 뭐길래</h3><div class="tags"><span>#ai 해킹</span><span>#GPT-6 사이버</span><span>#동적 위어드 머신 프로그래밍</span><span>#NGINX</span></div></div></a></div><footer><span>© 범생코드</span><a data-track="code_repo" href="https://github.com/beomsaengcode/beomsaeng-code">코드 저장소 (MIT)</a><a data-track="privacy" href="/privacy/">개인정보처리방침</a></footer></main></body></html>
