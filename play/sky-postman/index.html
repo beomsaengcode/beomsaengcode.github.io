@@ -3,7 +3,7 @@
 <title>하늘섬 우체부 해 보기 | 범생코드</title>
 <style>
 html,body{margin:0;height:100%;background:#0d1117;overflow:hidden;font-family:system-ui,"Malgun Gothic",sans-serif;color:#fff}
-#cover{position:absolute;inset:0;background:#0d1117 center/cover;display:flex;align-items:center;justify-content:center}
+#cover{position:absolute;inset:0;background:#0d1117 center/cover;display:flex;align-items:center;justify-content:center;cursor:pointer}
 #go{font:700 18px/1.4 inherit;font-family:inherit;padding:14px 26px;border:0;border-radius:999px;background:#0d1117;color:#fff;cursor:pointer;text-align:center}
 #go:focus-visible,#full:focus-visible{outline:3px solid #fff}
 #game{position:absolute;left:50%;top:50%;width:1280px;height:720px;border:0;transform-origin:0 0}
@@ -17,7 +17,7 @@ $('cover').style.backgroundImage=`url(${g}.jpg)`;
 const fit=()=>{if(!f)return;const s=Math.min(innerWidth/1280,innerHeight/720);f.style.transform=`scale(${s}) translate(-50%,-50%)`};
 addEventListener('resize',fit);
 if(!matchMedia('(any-pointer:fine)').matches){$('go').textContent='키보드가 있는 PC에서 할 수 있어요';$('go').disabled=true}
-$('go').onclick=()=>{f=document.createElement('iframe');f.id='game';f.title='하늘섬 우체부';f.allow='autoplay; fullscreen';f.src=g+'/index.html';f.onload=()=>f.focus();document.body.prepend(f);$('cover').hidden=true;$('full').hidden=!document.fullscreenEnabled;fit()};
+$('cover').onclick=()=>{if($('go').disabled)return;f=document.createElement('iframe');f.id='game';f.title='하늘섬 우체부';f.allow='autoplay; fullscreen';f.src=g+'/index.html';f.onload=()=>f.focus();document.body.prepend(f);$('cover').hidden=true;$('full').hidden=!document.fullscreenEnabled;fit()};
 $('full').onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();f.focus()};
 document.addEventListener('fullscreenchange',()=>{$('full').textContent=document.fullscreenElement?'작게 보기':'전체 화면';fit()});
 </script></body></html>
